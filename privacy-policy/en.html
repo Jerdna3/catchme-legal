@@ -18,7 +18,7 @@
       <p class="lang-switch">🇩🇪 <a href="./">Diese Erklärung auf Deutsch lesen</a></p>
       <div class="meta">
         <div><strong>Effective from:</strong> October 28, 2026</div>
-        <div><strong>Last updated:</strong> October 28, 2026</div>
+        <div><strong>Last updated:</strong> December 2, 2026</div>
       </div>
     </header>
 
@@ -33,14 +33,19 @@
         <div class="summary">
           <p><strong>Summary</strong></p>
           <ul>
-            <li>You don't need an account. You only enter a player name of your choice.</li>
+            <li>You don't need to sign up: no email address, no password. You only enter a player name of your choice.</li>
             <li>
               While you are in a round, the app sends your location to our game server. It only passes it on to the
               players of your round, and only as far as the rules of the game allow.
             </li>
             <li>
-              The game server stores nothing permanently: everything is kept in memory only and disappears shortly after
-              the round ends.
+              For rounds, the game server stores nothing permanently: everything is kept in memory only and disappears
+              shortly after the round ends.
+            </li>
+            <li>
+              The long game <strong>Turf</strong> (beta) runs for weeks. For it, the server permanently stores an account
+              made of a random identifier, your player name, the place of your base and your turf. The other players of
+              your world see your name, base and turf (see section 4&nbsp;g).
             </li>
             <li>The camera image and the motion sensors are only processed on your phone. Nothing is recorded or sent.</li>
             <li>No ads, no tracking, no analytics services, no sale of data.</li>
@@ -66,6 +71,12 @@
           view, the app shows game objects such as treasures, tools or the flag in the camera image. Our game server
           checks whether a move counts, so nobody can cheat.
         </p>
+        <p>
+          <strong>Turf</strong> (beta) is a long game without rounds: you set a base on the map, and the land around it
+          is your turf. On a conquest you walk a loop, and the ground it encloses is added. You play in a world of up to
+          100&nbsp;players, which can only be entered through an invitation link. Because Turf runs for weeks, the
+          server has to remember more for it than for a round (see section 4&nbsp;g).
+        </p>
       </section>
 
       <section id="data">
@@ -81,7 +92,7 @@
           <li>
             This also happens while the app runs in the background or the screen is off; otherwise the game wouldn't
             work with the phone in your pocket. On Android, a persistent notification shows that catch. is sharing your
-            location. Outside a round, the app does not use your location.
+            location. Outside a round, the app uses your location only in the long game Turf (see section 4&nbsp;g).
           </li>
           <li>
             The game server passes your location <strong>only to the players of the same round</strong>, and only as the
@@ -140,6 +151,11 @@
             You delete this data by clearing the app's storage in your phone's settings or by uninstalling the app. The
             app deletes the stored round itself when you leave the round.
           </li>
+          <li>
+            If you play Turf, the app also stores your Turf account (a random identifier and a secret key) and whether a
+            conquest is under way. If you clear the app's storage or uninstall the app, you only get back to your turf
+            with your backup code. The data on the server stays (see section&nbsp;6).
+          </li>
         </ul>
 
         <h3>e) Invitation links</h3>
@@ -149,6 +165,10 @@
             server. As with any web page, the server receives the IP address, the browser or device type and the language
             setting in order to show the right page. The page sets no cookies and contains no tracking services.
           </li>
+          <li>
+            An invitation to a world of Turf works the same way. Its page shows the name of the world or the player name
+            of its founder ("Anna's world") and how many are playing.
+          </li>
           <li>Messengers such as WhatsApp may call up the page themselves to show a preview of the link.</li>
         </ul>
 
@@ -156,7 +176,9 @@
         <ul>
           <li>
             With every connection to the game server, technically necessary data such as your
-            <strong>IP address</strong> is processed to establish and secure the connection.
+            <strong>IP address</strong> is processed to establish and secure the connection. When you create a Turf
+            account, the server keeps your IP address in memory for one hour to limit the number of new accounts per
+            connection.
           </li>
           <li>
             For the <strong>map</strong>, the app loads map data from Google Maps. Google receives technically necessary
@@ -172,6 +194,51 @@
           </li>
         </ul>
 
+        <h3>g) Turf (long game, beta)</h3>
+        <ul>
+          <li>
+            <strong>Account:</strong> When you open Turf for the first time and confirm your name, the server creates an
+            account for you: a random identifier and a secret key, without an email address, password or phone number.
+            The key is kept only on your phone; the server stores a check value of it, from which the key cannot be
+            worked out. The backup code in the app consists of the identifier and the key. Anyone who knows it can take
+            over your turf.
+          </li>
+          <li>
+            <strong>What is stored permanently:</strong> your player name, your color, your world, the place of your
+            base, the areas of your turf, your resources, buildings, crates, rockets and drones, your clan, your newest
+            30&nbsp;notices (for example who attacked you) and the times that go with them, such as when you joined.
+          </li>
+          <li>
+            <strong>Location while the screen is open:</strong> As long as the Turf screen is open, the app sends your
+            location to the server. The server uses it to check whether you are standing in your turf or close enough to
+            a crate, a building site or a building. It keeps only the latest measurement in memory and does not store
+            it.
+          </li>
+          <li>
+            <strong>Location during a conquest:</strong> When you start a conquest, the app records your path until you
+            end it, also while the app runs in the background or the screen is off. On Android, a persistent
+            notification shows that catch. is recording your conquest. Of the path, the server stores only the open
+            loop, that is the part since you left your turf, and deletes it as soon as the loop is closed or the conquest
+            has ended. What stays stored is the area you conquered. If the phone has no connection on the way, the app
+            remembers the points of the path and sends them later.
+          </li>
+          <li>
+            <strong>What the other players of your world see:</strong> your player name, your color, the place of your
+            base, your turf, your clan and contested areas. Notices mention names, for example who attacked or defended.
+            The turf itself also shows where you have been. So better not set your base at your home.
+          </li>
+          <li>
+            <strong>What they don't see:</strong> your location, not even within your own clan. There are two
+            exceptions: while you are on a conquest inside another player's turf, or sabotaging a building there, the
+            owner and their clan see you live on the map for as long as you are there. Your resources, crates and
+            buildings are seen only by you and your clan; someone else's building is seen by whoever stands closer than
+            100&nbsp;meters to it or reveals it with a drone.
+          </li>
+          <li>
+            <strong>Beta:</strong> Turf is still being tried out. Rules may change, and a world may be reset.
+          </li>
+        </ul>
+
         <p class="muted">
           <strong>Legal basis:</strong> We process this data to provide the game you want to play (Art.&nbsp;6(1)(b)
           GDPR) and on the basis of our legitimate interest in secure, fair and working gameplay and in updates of the
@@ -182,11 +249,16 @@
 
       <section id="recipients">
         <h2>5. Service providers and recipients</h2>
-        <p>Apart from the players of your round, only these service providers, which we need to run the app, receive data:</p>
+        <p>
+          Apart from the players of your round and the players of your world, only these service providers, which we
+          need to run the app, receive data:
+        </p>
         <ul>
           <li>
             <strong>Render</strong> (Render Services, Inc., USA) runs our game server in a data center in Frankfurt am
-            Main (EU). Location, player name, game data and the invitation pages go through it.
+            Main (EU). Location, player name, game data and the invitation pages go through it. For Turf, the database
+            with accounts and worlds is kept there too, on an encrypted disk of which Render makes a daily backup copy
+            and keeps it for 7&nbsp;days.
             <a href="https://render.com/privacy">Render's privacy policy</a>
           </li>
           <li>
@@ -217,10 +289,18 @@
         <h2>6. Retention</h2>
         <ul>
           <li>
-            <strong>Game server:</strong> location, player name and game data are kept in memory only, not in a
+            <strong>Game server, rounds:</strong> location, player name and game data are kept in memory only, not in a
             database. They disappear as soon as nobody is in the round any more. If someone loses the connection, the
             server keeps their seat until the end of the running round, otherwise for 5&nbsp;minutes. A round lasts at
             most 24&nbsp;hours, and every restart of the server deletes everything.
+          </li>
+          <li>
+            <strong>Game server, Turf:</strong> the account and the state of your game (see section 4&nbsp;g) are kept in
+            a database. They stay stored until you ask for deletion (see section&nbsp;11) or we discontinue Turf. If you
+            leave a world, the server deletes your game state there, and your turf becomes no man's land; your account
+            stays, and other players' notices may still mention your name. The server deletes the path of a conquest as
+            soon as it ends, at the latest 30&nbsp;days after the last measurement. Render's backup copies still contain
+            deleted data for up to 7&nbsp;days.
           </li>
           <li>
             <strong>Logs:</strong> our server writes neither locations nor game data to logs. The hosting provider Render
@@ -234,11 +314,12 @@
       </section>
 
       <section id="no-tracking">
-        <h2>7. No account, no ads, no tracking</h2>
+        <h2>7. No sign-up, no ads, no tracking</h2>
         <ul>
           <li>
-            The app needs no account, no email address and no phone number. It does not access contacts, photos or
-            files.
+            The app needs no email address, no password and no phone number. For rounds there is no account; for Turf
+            only the account from section 4&nbsp;g, which consists of a random identifier. The app does not access
+            contacts, photos or files.
           </li>
           <li>
             It contains no ads and no analytics or tracking services (no Google Analytics, no Firebase, no Crashlytics or
@@ -255,7 +336,7 @@
           <li><strong>Location (precise and approximate):</strong> your position in the game, see section 4&nbsp;a.</li>
           <li>
             <strong>Background location, foreground service and notifications:</strong> so the game keeps running with
-            the screen off; the notification shows that catch. is sharing your location.
+            the screen off; the notification shows that catch. is sharing your location or recording your conquest.
           </li>
           <li><strong>Camera:</strong> camera view, see section 4&nbsp;c.</li>
           <li><strong>High sampling rate motion sensors:</strong> so game objects stay steadily in place in the camera image.</li>
@@ -287,6 +368,11 @@
           join it as long as it hasn't started yet, so only share the code and the invitation link with people you want
           to play with. No software can guarantee absolute security; we limit data processing to what the game needs.
         </p>
+        <p>
+          A world of Turf can be entered by anyone who has its invitation link, and every member can invite more people.
+          Everyone in the world sees names, bases and turfs. Your Turf account is protected by the secret key on your
+          phone; don't pass your backup code on to anyone.
+        </p>
       </section>
 
       <section id="children">
@@ -307,9 +393,14 @@
           Information (HmbBfDI).
         </p>
         <p>
-          Since there are no accounts and the game server stores nothing permanently, we hold no data about you after a
-          round has ended. You delete the data on your phone yourself (see section 4&nbsp;d). For questions and requests,
-          you can reach us at <a href="mailto:pascalnuescheler@gmail.com">pascalnuescheler@gmail.com</a>.
+          For rounds there are no accounts, and the game server stores nothing permanently for them: we hold no data
+          about you after a round has ended. You delete the data on your phone yourself (see section 4&nbsp;d).
+        </p>
+        <p>
+          For Turf we store the data from section 4&nbsp;g. If you want to see it or have it deleted, write to us and
+          give your player name and the name of your world, or the first eight characters of your backup code. That is
+          your identifier; we don't need the whole code, and you shouldn't send it to anyone. For questions and
+          requests, you can reach us at <a href="mailto:pascalnuescheler@gmail.com">pascalnuescheler@gmail.com</a>.
         </p>
       </section>
 
