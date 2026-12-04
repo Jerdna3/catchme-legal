@@ -41,7 +41,7 @@ Statische Rechtstexte für die App **catch.** (`com.turfgames.app`, Android und 
 
 ## Wann die Erklärung angepasst werden muss
 
-Die Erklärung beschreibt den Stand vom 2. Dezember 2026 (catch. 0.5.0 mit dem Dauerspiel Revier als Beta):
+Die Erklärung beschreibt den Stand vom 4. Dezember 2026 (catch. 0.5.0 mit dem Dauerspiel Revier als Beta):
 
 - **Runden:** kein Konto, Spielername frei wählbar, Standort nur während einer Runde an den Game-Server (Render, Frankfurt), der dafür nichts dauerhaft speichert.
 - **Revier (Abschnitt 4 g):** ein Konto aus einer zufälligen Kennung, ohne E-Mail und Passwort. Der Server speichert dauerhaft Name, Welt, Basis, Revier und Spielstand in einer Datenbank auf einem Speicher bei Render (tägliche Sicherungskopie, 7 Tage). Die Spieler einer Welt sehen Name, Basis und Revier; der Standort bleibt verborgen, ausser bei Eindringlingen und Saboteuren. Gelöscht wird auf Anfrage per E-Mail.
