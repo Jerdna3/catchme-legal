@@ -49,10 +49,10 @@ Spanisch und Portugiesisch gibt es seit Version 0.6.0 der App (Dezember 2026). D
 
 ## Wann die Erklärung angepasst werden muss
 
-Die Erklärung beschreibt den Stand vom 5. Dezember 2026 (catch. 0.6.0 mit dem Dauerspiel Revier als Beta, mit Chat und Benachrichtigungen):
+Die Erklärung beschreibt den Stand vom 9. Dezember 2026 (catch. 0.6.0 mit dem Dauerspiel Revier als Beta, mit Chat und Benachrichtigungen, seit dem 9. Dezember mit Fangen und Gadgets):
 
 - **Runden:** kein Konto, Spielername frei wählbar, Standort nur während einer Runde an den Game-Server (Render, Frankfurt), der dafür nichts dauerhaft speichert.
-- **Revier (Abschnitt 4 g):** ein Konto aus einer zufälligen Kennung, ohne E-Mail und Passwort. Der Server speichert dauerhaft Name, Welt, Basis, Revier und Spielstand in einer Datenbank auf einem Speicher bei Render (tägliche Sicherungskopie, 7 Tage). Die Spieler einer Welt sehen Name, Basis und Revier; der Standort bleibt verborgen, ausser bei Eindringlingen und Saboteuren. Das Konto löscht man in der App selbst („Welt und Clan“), sonst auf Anfrage per E-Mail.
+- **Revier (Abschnitt 4 g):** ein Konto aus einer zufälligen Kennung, ohne E-Mail und Passwort. Der Server speichert dauerhaft Name, Welt, Basis, Revier und Spielstand in einer Datenbank auf einem Speicher bei Render (tägliche Sicherungskopie, 7 Tage). Die Spieler einer Welt sehen Name, Basis und Revier; der Standort bleibt verborgen, ausser bei Eindringlingen und Saboteuren, 5 Minuten nach einer Lichtschranke oder der Falle einer Attrappe und auf 300 m um ein laufendes Radar (mit Verkleidung nur auf 50 m). Wer ein fremdes Revier betritt, wird dessen Seite mit Namen gemeldet (höchstens einmal pro Stunde). Gadgets, Lichtschranken (Ort der Pfosten) und Attrappen gehören zum gespeicherten Spielstand. Das Konto löscht man in der App selbst („Welt und Clan“), sonst auf Anfrage per E-Mail.
 - **Chat und Benachrichtigungen (Revier, ab 0.6.0):** Nachrichten 30 Tage gespeichert, Meldungen bis 30 Tage nach der Bearbeitung, Stummschaltungen, Sperren und Blockierungen. Für Benachrichtigungen kennt der Server eine Adresse des Handys (Push-Token) mit Sprache und Zeitzone; zugestellt wird über Expo, Google (Firebase Cloud Messaging) und Apple (APNs). Mindestalter 13 Jahre.
 - **Sonst:** Kamera und Sensoren nur auf dem Handy, Google Maps, Updates über Expo, keine Werbung und keine Analyse-Dienste.
 
