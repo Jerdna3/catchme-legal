@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./en.html">English</a> · <a href="./pt.html">Português</a></p>
       <div class="meta">
         <div><strong>Vigente desde:</strong> 28 de octubre de 2026</div>
-        <div><strong>Última actualización:</strong> 15 de diciembre de 2026</div>
+        <div><strong>Última actualización:</strong> 17 de diciembre de 2026</div>
       </div>
     </header>
 
@@ -46,7 +46,9 @@
               El juego de larga duración <strong>Territorio</strong> (beta) se juega durante semanas. Para este juego, el
               servidor guarda de forma permanente una cuenta formada por un identificador aleatorio, así como tu nombre de
               jugador, la ubicación de tu base y tu territorio. Los demás jugadores de tu mundo ven tu nombre, tu base y tu
-              territorio (ver sección 4&nbsp;g).
+              territorio. En una conquista o una incursión de sabotaje, la app envía tu ubicación al servidor incluso con
+              el celular en el bolsillo, y entonces los rivales pueden verte en la medida en que lo permiten las reglas
+              del juego (ver sección 4&nbsp;g).
             </li>
             <li>
               Territorio tiene un <strong>chat</strong>; el servidor guarda los mensajes durante 30&nbsp;días. Si permites
@@ -82,7 +84,8 @@
         <p>
           <strong>Territorio</strong> (beta) es un juego de larga duración sin rondas: colocas una base en el mapa, y el
           terreno que la rodea es tu territorio. En una conquista caminas una vuelta, y el terreno que encierra se suma a
-          tu territorio. Juegas en un mundo de hasta 100&nbsp;jugadores, al que solo se puede entrar con un enlace de
+          tu territorio. En una incursión de sabotaje colocas, dentro del juego, bombas en los edificios de otros
+          jugadores. Juegas en un mundo de hasta 100&nbsp;jugadores, al que solo se puede entrar con un enlace de
           invitación. Cada mundo tiene un chat para todos, uno para cada clan y mensajes directos. Si quieres, tu celular
           te avisa de eventos importantes, como un ataque, incluso cuando la app está cerrada. Como Territorio se juega
           durante semanas, el servidor tiene que guardar más información para este juego que para una ronda (ver
@@ -170,9 +173,9 @@
           </li>
           <li>
             Si juegas a Territorio, la app también guarda tu cuenta de Territorio (un identificador aleatorio y una clave
-            secreta) y si hay una conquista en curso. Si borras el almacenamiento de la app o la desinstalas, solo puedes
-            volver a tu territorio con tu código de recuperación. Los datos en el servidor se conservan (ver
-            sección&nbsp;6).
+            secreta), si hay una conquista o una incursión de sabotaje en curso y qué mensajes descartaste deslizándolos.
+            Si borras el almacenamiento de la app o la desinstalas, solo puedes volver a tu territorio con tu código de
+            recuperación. Los datos en el servidor se conservan (ver sección&nbsp;6).
           </li>
         </ul>
 
@@ -226,48 +229,81 @@
           </li>
           <li>
             <strong>Qué se guarda de forma permanente:</strong> tu nombre de jugador, tu color, tu mundo, la ubicación de
-            tu base, las áreas de tu territorio, tus recursos, edificios, cajas, cohetes y drones, tu equipamiento (las
-            existencias, los cables trampa que colocaste con la ubicación de sus dos postes y los señuelos), qué edificios
-            de otros jugadores descubrieron tú o tu clan (tipo, ubicación, dueño y cuándo los vieron por última vez), tu
-            clan, las solicitudes a clanes y las invitaciones de clanes, tus 30&nbsp;avisos más recientes en la app (por
-            ejemplo, quién te atacó) y las fechas y horas correspondientes, como cuándo te uniste, cuándo moviste tu base
-            por última vez, cuándo termina un radar o un disfraz y si te atraparon y aún no volviste a tu terreno. Si
-            otro jugador te descubrió con un cable trampa o un señuelo, el servidor lo recuerda durante 5&nbsp;minutos.
+            tu base, las áreas de tu territorio, tus recursos, edificios, cajas, cohetes, drones y bombas, tu
+            equipamiento (las existencias, los cables trampa que colocaste con la ubicación de sus dos postes y los
+            señuelos), qué edificios de otros jugadores descubrieron tú o tu clan (tipo, ubicación, dueño y cuándo los
+            vieron por última vez), tu clan, las solicitudes a clanes y las invitaciones de clanes, tus 30&nbsp;avisos más
+            recientes en la app (por ejemplo, quién te atacó o por dónde entró alguien en tu territorio) y las fechas y
+            horas correspondientes, como cuándo te uniste, cuándo moviste tu base por última vez y cuándo termina un radar
+            o un disfraz.
           </li>
           <li>
             <strong>Ubicación con la pantalla abierta:</strong> Mientras la pantalla de Territorio esté abierta, la app
             envía tu ubicación al servidor. El servidor la usa para comprobar si estás dentro de tu territorio o lo
-            suficientemente cerca de una caja, un sitio de construcción, un edificio u otro jugador, si entras en el
-            territorio de otro jugador y si al hacerlo cruzas un cable trampa. Solo conserva en la memoria las mediciones
-            más recientes y no las almacena.
+            suficientemente cerca de una caja, un sitio de construcción, un edificio u otro jugador, y qué edificios de
+            otros jugadores hay cerca de ti. Solo conserva en la memoria las mediciones más recientes y no las almacena.
+            Mientras no estés ni en una conquista ni en una incursión de sabotaje, en los territorios de otros jugadores
+            no provocas ningún aviso ni activas ningún cable trampa.
           </li>
           <li>
-            <strong>Ubicación durante una conquista:</strong> Cuando inicias una conquista, la app registra tu recorrido
-            hasta que la terminas, también mientras la app está en segundo plano o la pantalla está apagada. En Android,
-            una notificación persistente muestra que catch. está registrando tu conquista. Del recorrido, el servidor solo
-            guarda la vuelta abierta, es decir, el tramo desde que saliste de tu territorio, y la elimina en cuanto se
-            cierra la vuelta o termina la conquista. Lo que queda guardado es el área que conquistaste. Si el celular no
-            tiene conexión en el camino, la app guarda los puntos del recorrido y los envía más tarde.
+            <strong>Ubicación durante una salida:</strong> Una salida es una conquista o una incursión de sabotaje. Cuando
+            inicias una, la app envía tu ubicación al servidor hasta que termina, también mientras la app está en segundo
+            plano o la pantalla está apagada. En Android, una notificación persistente muestra que catch. está registrando
+            tu conquista o que hay una incursión de sabotaje en curso. Si durante 5&nbsp;minutos no llega ninguna
+            ubicación, la salida termina sola.
+          </li>
+          <li>
+            <strong>Qué guarda el servidor de una salida:</strong> De una conquista guarda tu última posición y la vuelta
+            abierta, es decir, el tramo que recorriste desde que saliste de tu territorio. Elimina la vuelta en cuanto se
+            cierra, y ambas cosas cuando termina la conquista. Lo que queda guardado es el área que conquistaste. Si el
+            celular no tiene conexión en el camino, la app guarda los puntos del recorrido y los envía más tarde. De una
+            incursión de sabotaje no guarda ningún recorrido: las mediciones más recientes solo están en la memoria. De
+            cada salida guarda, mientras dura, cuándo empezó, cuándo llegó la última ubicación, por qué territorios pasó y
+            cuántas bombas llevas. Si termina fuera de tu terreno, recuerda cómo (por ejemplo, quién te atrapó) hasta que
+            vuelves a él. Cuando entras en el territorio de otro jugador, recuerda durante 10&nbsp;minutos que fuiste tú y
+            por dónde; si te descubrió un cable trampa o un señuelo, lo recuerda durante 5&nbsp;minutos. Después elimina
+            ambos datos, a más tardar la próxima vez que se abra el mundo.
           </li>
           <li>
             <strong>Qué ven los demás jugadores de tu mundo:</strong> tu nombre de jugador, tu color, la ubicación de tu
             base, tu territorio, tu clan y las áreas en disputa. Los avisos mencionan nombres, por ejemplo, quién atacó,
-            quién defendió o quién atrapó a alguien. Si entras en el territorio de otro jugador mientras la app envía tu
-            ubicación, el dueño y su clan reciben un aviso con tu nombre (como máximo una vez por hora), pero no tu
-            ubicación. El propio territorio también muestra por dónde pasaste. Por eso, es mejor que no pongas tu base
-            en tu casa. Puedes moverla más adelante, como máximo cada 7&nbsp;días y solo dentro de tu propio territorio;
-            pero quien ya vio el lugar anterior lo conoce.
+            quién defendió o quién atrapó a alguien. Si en una salida entras en el territorio de otro jugador, el dueño y
+            su clan reciben un aviso sin tu nombre, y su mapa muestra durante 10&nbsp;minutos un círculo alrededor del
+            lugar por donde entraste. El aviso conserva ese lugar, sin tu nombre, hasta que lo reemplazan avisos más
+            nuevos. El propio territorio también muestra por dónde pasaste. Por eso, es mejor que no pongas tu base en tu
+            casa. Puedes moverla más adelante, como máximo cada 7&nbsp;días y solo dentro de tu propio territorio; pero
+            quien ya vio el lugar anterior lo conoce.
           </li>
           <li>
-            <strong>Qué no ven:</strong> tu ubicación, ni siquiera dentro de tu propio clan. Las únicas excepciones se
-            refieren a otro lado, es decir, otro jugador junto con su clan. Ese lado te ve en tiempo real en el mapa
-            mientras estés en una conquista dentro de su territorio o saboteando allí un edificio; durante
-            5&nbsp;minutos después de que pases por uno de sus cables trampa o sabotees uno de sus señuelos; y mientras
-            estés a 300&nbsp;metros o menos de alguien de ese lado que haya encendido un radar (un radar funciona
-            5&nbsp;minutos). Con un disfraz, durante ese tiempo solo te ve quien esté a 50&nbsp;metros o menos de ti.
-            Tus recursos, cajas, edificios y cables trampa solo los ven tú y tu clan; el edificio de otro jugador lo ve
-            quien esté a menos de 100&nbsp;metros de él o lo revele con un dron. Después queda en el mapa de ese lado tal
-            como lo vio por última vez, aunque ya lo hayas demolido.
+            <strong>Quién ve tu ubicación:</strong> Tu propio clan no la ve nunca. Otro lado, es decir, otro jugador junto
+            con su clan, te ve en el mapa solo en estos casos:
+            <ul>
+              <li>
+                <strong>De cerca:</strong> Si en una salida entraste en su territorio, hasta que termine la salida te ven
+                los jugadores de ese lado que estén a 50&nbsp;metros o menos de ti.
+              </li>
+              <li>
+                <strong>En tiempo real, todo el lado:</strong> mientras colocas una bomba en uno de sus edificios; en una
+                conquista, mientras estés en su territorio a menos de 300&nbsp;metros de una de sus torres de defensa; en
+                una salida, durante 5&nbsp;minutos después de que pases por uno de sus cables trampa o sabotees uno de sus
+                señuelos; y en una salida, mientras estés a 300&nbsp;metros o menos de alguien de ese lado que haya
+                encendido un radar (un radar funciona 5&nbsp;minutos).
+              </li>
+              <li>
+                <strong>Con el radar de un atacante:</strong> Si alguien pasó en una salida por tu territorio o el de tu
+                clan y enciende un radar, su lado te ve mientras estés a 300&nbsp;metros o menos de esa persona, te hayas
+                movido al menos 50&nbsp;metros en los últimos 2&nbsp;minutos y la app envíe tu ubicación. Esto también
+                ocurre si tú no estás en una salida.
+              </li>
+            </ul>
+            En una salida, en tu propio terreno y el de tu clan solo se te puede ver mientras colocas una bomba y en el
+            radar de un atacante. Quien te ve también ve tu nombre. Con un disfraz solo te ve quien esté a
+            50&nbsp;metros o menos de ti, y sin tu nombre. Quien te atrapa siempre se entera de tu nombre.
+          </li>
+          <li>
+            <strong>Qué no ven:</strong> Tus recursos, cajas, edificios y cables trampa solo los ven tú y tu clan; el
+            edificio de otro jugador lo ve quien esté a menos de 100&nbsp;metros de él o lo revele con un dron. Después
+            queda en el mapa de ese lado tal como lo vio por última vez, aunque ya lo hayas demolido.
           </li>
           <li>
             <strong>Chat:</strong> Cada mundo tiene un chat para todos los jugadores del mundo, uno para cada clan y
@@ -382,8 +418,8 @@
             supresión (ver sección&nbsp;11) o dejemos de ofrecer Territorio. Si sales de un mundo, el servidor elimina tu
             progreso en ese mundo y tu territorio pasa a ser tierra de nadie; tu cuenta se mantiene, y los avisos de otros
             jugadores pueden seguir mencionando tu nombre. El servidor elimina el recorrido de una conquista en cuanto
-            esta termina, a más tardar 30&nbsp;días después de la última medición. Elimina los mensajes del chat después
-            de 30&nbsp;días, y las denuncias que recibimos, 30&nbsp;días después de haberlas gestionado. Elimina la
+            esta termina; sin una nueva ubicación, termina sola después de 5&nbsp;minutos. Elimina los mensajes del chat
+            después de 30&nbsp;días, y las denuncias que recibimos, 30&nbsp;días después de haberlas gestionado. Elimina la
             dirección para las notificaciones cuando desactivas las notificaciones, cuando Expo indica que no es válida
             (por ejemplo, porque se desinstaló la app) o junto con tu cuenta. Las copias de seguridad de Render siguen
             conteniendo los datos eliminados durante un máximo de 7&nbsp;días.
@@ -427,7 +463,8 @@
           </li>
           <li>
             <strong>Notificaciones:</strong> la notificación que indica que catch. está compartiendo tu ubicación o
-            registrando tu conquista y, en Territorio, las notificaciones que configures en la app.
+            registrando tu conquista, o que hay una incursión de sabotaje en curso, la advertencia de que en una salida ya
+            no llega tu ubicación y, en Territorio, las notificaciones que configures en la app.
           </li>
           <li><strong>Cámara:</strong> vista de cámara, ver sección 4&nbsp;c.</li>
           <li><strong>Sensores de movimiento con alta frecuencia de muestreo:</strong> para que los objetos del juego se mantengan estables en su lugar en la imagen de la cámara.</li>

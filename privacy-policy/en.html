@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./es.html">Español</a> · <a href="./pt.html">Português</a></p>
       <div class="meta">
         <div><strong>Effective from:</strong> October 28, 2026</div>
-        <div><strong>Last updated:</strong> December 15, 2026</div>
+        <div><strong>Last updated:</strong> December 17, 2026</div>
       </div>
     </header>
 
@@ -45,7 +45,9 @@
             <li>
               The long game <strong>Turf</strong> (beta) runs for weeks. For it, the server permanently stores an account
               made of a random identifier, your player name, the place of your base and your turf. The other players of
-              your world see your name, base and turf (see section 4&nbsp;g).
+              your world see your name, base and turf. On a conquest or a sabotage raid, the app sends your location to
+              the server even while your phone is in your pocket, and opponents can then see you as far as the rules of
+              the game allow (see section 4&nbsp;g).
             </li>
             <li>
               Turf has a <strong>chat</strong>; the server keeps messages for 30&nbsp;days. If you allow
@@ -79,11 +81,12 @@
         </p>
         <p>
           <strong>Turf</strong> (beta) is a long game without rounds: you set a base on the map, and the land around it
-          is your turf. On a conquest you walk a loop, and the ground it encloses is added. You play in a world of up to
-          100&nbsp;players, which can only be entered through an invitation link. Every world has a chat for everyone,
-          one for each clan and direct messages. If you like, your phone tells you about important events, such as an
-          attack, even when the app is closed. Because Turf runs for weeks, the server has to remember more for it than
-          for a round (see section 4&nbsp;g).
+          is your turf. On a conquest you walk a loop, and the ground it encloses is added. On a sabotage raid you plant
+          bombs at other players' buildings, all within the game. You play in a world of up to 100&nbsp;players, which can
+          only be entered through an invitation link. Every world has a chat for everyone, one for each clan and direct
+          messages. If you like, your phone tells you about important events, such as an attack, even when the app is
+          closed. Because Turf runs for weeks, the server has to remember more for it than for a round (see
+          section 4&nbsp;g).
         </p>
       </section>
 
@@ -162,9 +165,10 @@
             app deletes the stored round itself when you leave the round.
           </li>
           <li>
-            If you play Turf, the app also stores your Turf account (a random identifier and a secret key) and whether a
-            conquest is under way. If you clear the app's storage or uninstall the app, you only get back to your turf
-            with your backup code. The data on the server stays (see section&nbsp;6).
+            If you play Turf, the app also stores your Turf account (a random identifier and a secret key), whether a
+            conquest or a sabotage raid is under way and which messages you have swiped away. If you clear the app's
+            storage or uninstall the app, you only get back to your turf with your backup code. The data on the server
+            stays (see section&nbsp;6).
           </li>
         </ul>
 
@@ -215,46 +219,78 @@
           </li>
           <li>
             <strong>What is stored permanently:</strong> your player name, your color, your world, the place of your
-            base, the areas of your turf, your resources, buildings, crates, rockets and drones, your gadgets (the stock,
-            tripwires you put up with the places of their two posts, and decoys), which buildings of other players you or
-            your clan discovered (kind, place, owner and when you last saw them), your clan, requests to clans and
-            invitations from clans, your newest 30&nbsp;notices in the app (for example who attacked you) and the times
-            that go with them, such as when you joined, when you last moved your base, when a radar or a disguise ends
-            and whether you were caught and are not back on your own ground yet. If another player discovered you with a
-            tripwire or a decoy, the server remembers that for 5&nbsp;minutes.
+            base, the areas of your turf, your resources, buildings, crates, rockets, drones and bombs, your gadgets (the
+            stock, tripwires you put up with the places of their two posts, and decoys), which buildings of other players
+            you or your clan discovered (kind, place, owner and when you last saw them), your clan, requests to clans and
+            invitations from clans, your newest 30&nbsp;notices in the app (for example who attacked you, or where
+            someone came into your turf) and the times that go with them, such as when you joined, when you last moved
+            your base and when a radar or a disguise ends.
           </li>
           <li>
             <strong>Location while the screen is open:</strong> As long as the Turf screen is open, the app sends your
             location to the server. The server uses it to check whether you are standing in your turf or close enough to
-            a crate, a building site, a building or another player, whether you enter another player's turf and whether
-            you cross a tripwire on the way. It keeps only the latest measurements in memory and does not store them.
+            a crate, a building site, a building or another player, and which buildings of other players are near you. It
+            keeps only the latest measurements in memory and does not store them. While you are neither on a conquest nor
+            on a sabotage raid, you set off no notice and no tripwire in other players' turf.
           </li>
           <li>
-            <strong>Location during a conquest:</strong> When you start a conquest, the app records your path until you
-            end it, also while the app runs in the background or the screen is off. On Android, a persistent
-            notification shows that catch. is recording your conquest. Of the path, the server stores only the open
-            loop, that is the part since you left your turf, and deletes it as soon as the loop is closed or the conquest
-            has ended. What stays stored is the area you conquered. If the phone has no connection on the way, the app
-            remembers the points of the path and sends them later.
+            <strong>Location on a tour:</strong> A tour is a conquest or a sabotage raid. When you start one, the app
+            sends your location to the server until it ends, also while the app runs in the background or the screen is
+            off. On Android, a persistent notification shows that catch. is recording your conquest or that a sabotage
+            raid is under way. If no location arrives for 5&nbsp;minutes, the tour ends by itself.
+          </li>
+          <li>
+            <strong>What the server stores of a tour:</strong> Of a conquest it stores your last position and the open
+            loop, that is the part of your path since you left your turf. It deletes the loop as soon as it is closed,
+            and both when the conquest ends. What stays stored is the area you conquered. If the phone has no connection
+            on the way, the app remembers the points of the path and sends them later. Of a sabotage raid the server
+            stores no path: the latest measurements are kept in memory only. For every tour it stores, while the tour
+            lasts, when it started, when a location last arrived, whose turfs it led through and how many bombs you have
+            with you. If the tour ends outside your own ground, the server remembers how (for example who caught you)
+            until you are back there. When you come into another player's turf, it remembers for 10&nbsp;minutes that it
+            was you and where; if a tripwire or a decoy discovered you, it remembers that for 5&nbsp;minutes. After that
+            it deletes both, at the latest the next time the world is opened.
           </li>
           <li>
             <strong>What the other players of your world see:</strong> your player name, your color, the place of your
             base, your turf, your clan and contested areas. Notices mention names, for example who attacked, defended or
-            caught someone. If you enter another player's turf while the app is sending your location, the owner and
-            their clan get a notice with your name (at most once an hour), but not your location. The turf itself also
-            shows where you have been. So better not set your base at your home. You can move it later, at most every
-            7&nbsp;days and only within your own turf; but whoever has already seen the old place knows it.
+            caught someone. If you come into another player's turf on a tour, the owner and their clan get a notice
+            without your name, and for 10&nbsp;minutes their map shows a circle around the place where you came in. The
+            notice keeps that place, without your name, until newer notices push it out. The turf itself also shows where
+            you have been. So better not set your base at your home. You can move it later, at most every 7&nbsp;days and
+            only within your own turf; but whoever has already seen the old place knows it.
           </li>
           <li>
-            <strong>What they don't see:</strong> your location, not even within your own clan. The only exceptions
-            concern another side, that is another player together with their clan. That side sees you live on the map
-            while you are on a conquest inside its turf or sabotaging a building there; for 5&nbsp;minutes after you
-            walked through one of its tripwires or sabotaged one of its decoys; and while you are within
-            300&nbsp;meters of someone of that side who switched on a radar (a radar runs for 5&nbsp;minutes). In
-            disguise, only those within 50&nbsp;meters of you see you during that time. Your resources, crates,
-            buildings and tripwires are seen only by you and your clan; someone else's building is seen by whoever
-            stands closer than 100&nbsp;meters to it or reveals it with a drone. After that it stays on that side's map
-            as they last saw it, even if you have demolished it since.
+            <strong>Who sees your location:</strong> Your own clan never does. Another side, that is another player
+            together with their clan, sees you on the map only in these cases:
+            <ul>
+              <li>
+                <strong>From close by:</strong> Once you have come into its turf on a tour, the players of that side who
+                are within 50&nbsp;meters of you see you until the tour ends.
+              </li>
+              <li>
+                <strong>Live, the whole side:</strong> while you are planting a bomb at one of its buildings; on a
+                conquest, while you are in its turf and less than 300&nbsp;meters from one of its defence towers; on a
+                tour, for 5&nbsp;minutes after you walked through one of its tripwires or sabotaged one of its decoys;
+                and on a tour, while you are within 300&nbsp;meters of someone of that side who switched on a radar (a
+                radar runs for 5&nbsp;minutes).
+              </li>
+              <li>
+                <strong>With an attacker's radar:</strong> If someone came through your turf or your clan's on a tour and
+                switches on a radar, their side sees you while you are within 300&nbsp;meters of them, have moved at
+                least 50&nbsp;meters in the last 2&nbsp;minutes and the app is sending your location. This also applies
+                if you are not on a tour yourself.
+              </li>
+            </ul>
+            On your own ground and your clan's, you can be seen on a tour only while you are planting a bomb, and on an
+            attacker's radar. Whoever sees you also sees your name. In disguise, only those within 50&nbsp;meters of you
+            see you, and without your name. Whoever catches you always learns it.
+          </li>
+          <li>
+            <strong>What they don't see:</strong> Your resources, crates, buildings and tripwires are seen only by you
+            and your clan; someone else's building is seen by whoever stands closer than 100&nbsp;meters to it or reveals
+            it with a drone. After that it stays on that side's map as they last saw it, even if you have demolished it
+            since.
           </li>
           <li>
             <strong>Chat:</strong> Every world has a chat for all players of the world, one for each clan and direct
@@ -363,8 +399,8 @@
             a database. They stay stored until you delete your account in the app, ask for deletion (see
             section&nbsp;11) or we discontinue Turf. If you leave a world, the server deletes your game state there, and
             your turf becomes no man's land; your account stays, and other players' notices may still mention your name.
-            The server deletes the path of a conquest as soon as it ends, at the latest 30&nbsp;days after the last
-            measurement. It deletes chat messages after 30&nbsp;days, reports to us 30&nbsp;days after we have handled
+            The server deletes the path of a conquest as soon as it ends; without a new location, it ends by itself after
+            5&nbsp;minutes. It deletes chat messages after 30&nbsp;days, reports to us 30&nbsp;days after we have handled
             them. It deletes the address for notifications when you forbid notifications, when Expo reports it as
             invalid (for example because the app was uninstalled) or with your account. Render's backup copies still
             contain deleted data for up to 7&nbsp;days.
@@ -407,8 +443,9 @@
             off.
           </li>
           <li>
-            <strong>Notifications:</strong> the notice that catch. is sharing your location or recording your conquest,
-            and in Turf the notifications you set in the app.
+            <strong>Notifications:</strong> the notice that catch. is sharing your location or recording your conquest, or
+            that a sabotage raid is under way, the warning when no location arrives any more on a tour, and in Turf the
+            notifications you set in the app.
           </li>
           <li><strong>Camera:</strong> camera view, see section 4&nbsp;c.</li>
           <li><strong>High sampling rate motion sensors:</strong> so game objects stay steadily in place in the camera image.</li>
