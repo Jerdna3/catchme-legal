@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./en.html">English</a> · <a href="./es.html">Español</a> · <a href="./pt.html">Português</a></p>
       <div class="meta">
         <div><strong>Gültig ab:</strong> 28. Oktober 2026</div>
-        <div><strong>Zuletzt aktualisiert:</strong> 18. Dezember 2026</div>
+        <div><strong>Zuletzt aktualisiert:</strong> 20. Dezember 2026</div>
       </div>
     </header>
 
@@ -162,7 +162,8 @@
             Die App speichert auf deinem Handy deinen Spielernamen, die Runde, in der du gerade bist (ihren Code und eine
             Kennung, damit du nach einem Neustart der App zurückkommst), ob du die Karte als Satellitenbild sehen willst,
             und im Dauerspiel Revier, welche Gebäude du auf der Karte ausgeblendet hast und welche neuen du dir schon
-            angesehen hast (damit die App sie nicht mehr als neu markiert).
+            angesehen hast (damit die App sie nicht mehr als neu markiert). Ausserdem merkt sie sich, welche
+            Neuigkeiten sie dir nach einem Update schon gezeigt hat.
           </li>
           <li>
             Diese Daten löschst du, indem du in den Einstellungen deines Handys den Speicher der App löschst oder die App
@@ -225,7 +226,8 @@
           <li>
             <strong>Was dauerhaft gespeichert wird:</strong> dein Spielername, deine Farbe, deine Welt, der Ort deiner
             Basis, die Flächen deines Reviers, deine Ressourcen, Gebäude, Raketen, Drohnen und Bomben, deine
-            Gadgets (den Vorrat, aufgestellte Lichtschranken mit dem Ort ihrer beiden Pfosten und Attrappen), welche
+            Gadgets (den Vorrat, aufgestellte Lichtschranken mit dem Ort ihrer beiden Pfosten und Attrappen), deine
+            Wächter (ihr Gebiet und der Weg, den sie gerade gehen), welche
             Gebäude anderer Spieler du oder dein Clan entdeckt habt (Art, Ort, Besitzer und wann ihr sie zuletzt gesehen
             habt), dein Clan, Anfragen an Clans und Einladungen von Clans, deine neuesten 30&nbsp;Meldungen in der App
             (zum Beispiel wer dich angegriffen hat oder wo jemand in dein Revier gekommen ist) und die Zeitpunkte dazu,
@@ -264,8 +266,8 @@
             sie geführt hat und wie viele Bomben du dabeihast. Endet sie ausserhalb deines Landes, merkt er sich, wie
             (zum Beispiel wer dich gefangen hat), bis du zurück auf eigenem Land bist. Kommst du in ein fremdes Revier,
             merkt er sich für 10&nbsp;Minuten, dass du es warst und an welcher Stelle; hat dich eine Lichtschranke oder
-            eine Attrappe entdeckt, merkt er sich das für 5&nbsp;Minuten. Danach löscht er beides, spätestens wenn die
-            Welt das nächste Mal geöffnet wird.
+            eine Attrappe entdeckt oder hast du einen Wächter gefangen, merkt er sich das für 5&nbsp;Minuten. Danach
+            löscht er beides, spätestens wenn die Welt das nächste Mal geöffnet wird.
           </li>
           <li>
             <strong>Was die anderen Spieler deiner Welt sehen:</strong> deinen Spielernamen, deine Farbe, den Ort deiner
@@ -288,9 +290,10 @@
               <li>
                 <strong>Live, die ganze Seite:</strong> während du an einem ihrer Gebäude eine Bombe legst; auf einer
                 Eroberung, solange du in ihrem Revier weniger als 300&nbsp;Meter von einem ihrer Abwehrtürme entfernt
-                bist; auf einer Tour 5&nbsp;Minuten lang, nachdem du durch eine ihrer Lichtschranken gelaufen bist oder
-                eine ihrer Attrappen sabotiert hast; und auf einer Tour, solange du höchstens 300&nbsp;Meter von jemandem
-                dieser Seite entfernt bist, der ein Radar eingeschaltet hat (ein Radar läuft 5&nbsp;Minuten).
+                bist; auf einer Tour 5&nbsp;Minuten lang, nachdem du durch eine ihrer Lichtschranken gelaufen bist, eine
+                ihrer Attrappen sabotiert oder einen ihrer Wächter gefangen hast; und auf einer Tour, solange du
+                höchstens 300&nbsp;Meter von jemandem dieser Seite entfernt bist, der ein Radar eingeschaltet hat (ein
+                Radar läuft 5&nbsp;Minuten).
               </li>
               <li>
                 <strong>Mit dem Radar eines Angreifers:</strong> Ist jemand auf einer Tour durch dein Revier oder das
@@ -309,6 +312,17 @@
             dein Clan; ein fremdes Gebäude sieht, wer näher als 100&nbsp;Meter davorsteht oder es mit einer Drohne
             aufdeckt. Danach bleibt es auf der Karte dieser Seite, so wie sie es zuletzt gesehen hat, auch wenn du es
             inzwischen abgerissen hast.
+          </li>
+          <li>
+            <strong>Wächter:</strong> Wächter laufen auf Strassen und Wegen aus OpenStreetMap. Diese Wege lädt unser
+            Server bei der Overpass API, die der FOSSGIS e.V. in Deutschland betreibt, in Kartenausschnitten von einigen
+            hundert Metern rund um die Gebiete, in denen Wächter unterwegs sind. Die Anfrage kommt vom Server, nicht von
+            deinem Handy, und enthält nur den Kartenausschnitt: keinen Namen, keinen Standort und keine Kennung eines
+            Spielers. FOSSGIS kann daraus höchstens schliessen, dass in dieser Gegend jemand catch. spielt. Der Server
+            speichert die Wege ohne Bezug zu Spielern. Deine Wächter sieht dein Clan samt ihrem Weg; eine andere Seite
+            sieht einen Wächter wie ein Gebäude (aus der Nähe, mit einer Drohne oder einem Radar), aber nicht seinen
+            Weg. Jagt dich auf einer Tour ein fremder Wächter, führt sein Weg, den der Server mit der Welt speichert, zu
+            der Stelle, an der du zuletzt warst; nach wenigen Minuten ist dieser Teil des Weges wieder gelöscht.
           </li>
           <li>
             <strong>Chat:</strong> In jeder Welt gibt es einen Chat für alle Spieler der Welt, einen für jeden Clan und
@@ -396,6 +410,12 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a>.
           </li>
           <li>
+            <strong>FOSSGIS e.V.</strong> (Deutschland) betreibt die Overpass API, bei der unser Server die Wege für
+            die Wächter in Revier lädt, siehe Abschnitt 4&nbsp;g. FOSSGIS erhält dabei nur Kartenausschnitte, keine
+            Daten über dich.
+            <a href="https://www.fossgis.de/datenschutzerkl%C3%A4rung/">Datenschutzerklärung von FOSSGIS</a>
+          </li>
+          <li>
             <strong>Google Play</strong> und <strong>Apple</strong> (App Store, TestFlight) vertreiben die App. Sie
             stellen uns zusammengefasste Statistiken zu Installationen und Abstürzen zur Verfügung; über TestFlight
             erhalten wir zudem Absturzberichte und das Feedback, das du selbst sendest. Es gelten die
@@ -404,9 +424,10 @@
           </li>
         </ul>
         <p>
-          Diese Dienstleister haben ihren Sitz in den USA, Daten können deshalb auch dorthin übermittelt werden. Die
-          Anbieter stützen solche Übermittlungen nach eigenen Angaben auf anerkannte Garantien wie
-          Standardvertragsklauseln oder das Data Privacy Framework; Einzelheiten stehen in ihren Datenschutzerklärungen.
+          Bis auf FOSSGIS haben diese Dienstleister ihren Sitz in den USA, Daten können deshalb auch dorthin
+          übermittelt werden. Die Anbieter stützen solche Übermittlungen nach eigenen Angaben auf anerkannte Garantien
+          wie Standardvertragsklauseln oder das Data Privacy Framework; Einzelheiten stehen in ihren
+          Datenschutzerklärungen.
         </p>
       </section>
 

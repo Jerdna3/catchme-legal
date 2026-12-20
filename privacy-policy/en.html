@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./es.html">Español</a> · <a href="./pt.html">Português</a></p>
       <div class="meta">
         <div><strong>Effective from:</strong> October 28, 2026</div>
-        <div><strong>Last updated:</strong> December 18, 2026</div>
+        <div><strong>Last updated:</strong> December 20, 2026</div>
       </div>
     </header>
 
@@ -158,7 +158,8 @@
             The app stores on your phone your player name, the round you are currently in (its code and an identifier so
             you can return after restarting the app), whether you want to see the map as a satellite image and, in the
             long game Turf, which buildings you have hidden on the map and which new ones you have already looked at (so
-            the app stops marking them as new).
+            the app stops marking them as new). It also remembers which news it has already shown you after an
+            update.
           </li>
           <li>
             You delete this data by clearing the app's storage in your phone's settings or by uninstalling the app. The
@@ -220,7 +221,8 @@
           <li>
             <strong>What is stored permanently:</strong> your player name, your color, your world, the place of your
             base, the areas of your turf, your resources, buildings, rockets, drones and bombs, your gadgets (the
-            stock, tripwires you put up with the places of their two posts, and decoys), which buildings of other players
+            stock, tripwires you put up with the places of their two posts, and decoys), your guards (their area and the
+            way they are walking), which buildings of other players
             you or your clan discovered (kind, place, owner and when you last saw them), your clan, requests to clans and
             invitations from clans, your newest 30&nbsp;notices in the app (for example who attacked you, or where
             someone came into your turf) and the times that go with them, such as when you joined, when you last moved
@@ -255,8 +257,8 @@
             lasts, when it started, when a location last arrived, whose turfs it led through and how many bombs you have
             with you. If the tour ends outside your own ground, the server remembers how (for example who caught you)
             until you are back there. When you come into another player's turf, it remembers for 10&nbsp;minutes that it
-            was you and where; if a tripwire or a decoy discovered you, it remembers that for 5&nbsp;minutes. After that
-            it deletes both, at the latest the next time the world is opened.
+            was you and where; if a tripwire or a decoy discovered you or you caught a guard, it remembers that for
+            5&nbsp;minutes. After that it deletes both, at the latest the next time the world is opened.
           </li>
           <li>
             <strong>What the other players of your world see:</strong> your player name, your color, the place of your
@@ -278,7 +280,8 @@
               <li>
                 <strong>Live, the whole side:</strong> while you are planting a bomb at one of its buildings; on a
                 conquest, while you are in its turf and less than 300&nbsp;meters from one of its defence towers; on a
-                tour, for 5&nbsp;minutes after you walked through one of its tripwires or sabotaged one of its decoys;
+                tour, for 5&nbsp;minutes after you walked through one of its tripwires, sabotaged one of its decoys or
+                caught one of its guards;
                 and on a tour, while you are within 300&nbsp;meters of someone of that side who switched on a radar (a
                 radar runs for 5&nbsp;minutes).
               </li>
@@ -298,6 +301,17 @@
             and your clan; someone else's building is seen by whoever stands closer than 100&nbsp;meters to it or reveals
             it with a drone. After that it stays on that side's map as they last saw it, even if you have demolished it
             since.
+          </li>
+          <li>
+            <strong>Guards:</strong> Guards walk on streets and paths from OpenStreetMap. Our server loads these ways
+            from the Overpass API, run by FOSSGIS e.V. in Germany, in map sections a few hundred meters wide around the
+            areas where guards are on duty. The request comes from the server, not from your phone, and contains only
+            the map section: no name, no location and no identifier of a player. At most, FOSSGIS can tell from it that
+            someone plays catch. in that area. The server stores the ways without any link to players. Your clan sees
+            your guards together with their way; another side sees a guard like a building (from close by, with a drone
+            or with a radar), but not its way. If a guard of another side chases you on a tour, its way, which the
+            server stores with the world, leads to the place where you last were; after a few minutes this part of the
+            way is deleted again.
           </li>
           <li>
             <strong>Chat:</strong> Every world has a chat for all players of the world, one for each clan and direct
@@ -378,6 +392,11 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a> apply.
           </li>
           <li>
+            <strong>FOSSGIS e.V.</strong> (Germany) runs the Overpass API, from which our server loads the ways for the
+            guards in Turf, see section 4&nbsp;g. FOSSGIS receives only map sections, no data about you.
+            <a href="https://www.fossgis.de/datenschutzerkl%C3%A4rung/">FOSSGIS's privacy policy (in German)</a>
+          </li>
+          <li>
             <strong>Google Play</strong> and <strong>Apple</strong> (App Store, TestFlight) distribute the app. They
             provide us with aggregated statistics on installs and crashes; through TestFlight we also receive crash
             reports and the feedback you send yourself. The privacy policies of
@@ -386,8 +405,8 @@
           </li>
         </ul>
         <p>
-          These service providers are based in the USA, so data may also be transferred there. According to the
-          providers, such transfers rely on recognized safeguards such as standard contractual clauses or the Data
+          Except for FOSSGIS, these service providers are based in the USA, so data may also be transferred there.
+          According to the providers, such transfers rely on recognized safeguards such as standard contractual clauses or the Data
           Privacy Framework; details are in their privacy policies.
         </p>
       </section>

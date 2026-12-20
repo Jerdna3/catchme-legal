@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./en.html">English</a> · <a href="./es.html">Español</a></p>
       <div class="meta">
         <div><strong>Em vigor desde:</strong> 28 de outubro de 2026</div>
-        <div><strong>Última atualização:</strong> 18 de dezembro de 2026</div>
+        <div><strong>Última atualização:</strong> 20 de dezembro de 2026</div>
       </div>
     </header>
 
@@ -161,7 +161,8 @@
             O app armazena no seu celular seu nome de jogador, a rodada em que você está no momento (o código dela e um
             identificador, para que você possa voltar depois de reiniciar o app), se você quer ver o mapa como imagem de
             satélite e, no jogo de longa duração Território, quais construções você ocultou no mapa e quais construções
-            novas você já viu (para que o app deixe de marcá-las como novas).
+            novas você já viu (para que o app deixe de marcá-las como novas). Além disso, ele lembra quais novidades já
+            mostrou a você depois de uma atualização.
           </li>
           <li>
             Você exclui esses dados limpando o armazenamento do app nas configurações do celular ou desinstalando o app.
@@ -223,7 +224,8 @@
           <li>
             <strong>O que é armazenado de forma permanente:</strong> seu nome de jogador, sua cor, seu mundo, o local da
             sua base, as áreas do seu território, seus recursos, construções, foguetes, drones e bombas, seus
-            equipamentos (o estoque, as barreiras laser que você instalou com o local dos dois postes e as iscas), quais
+            equipamentos (o estoque, as barreiras laser que você instalou com o local dos dois postes e as iscas), seus
+            guardas (a área deles e o caminho que estão percorrendo), quais
             construções de outros jogadores você ou seu clã descobriu (tipo, local, dono e quando foram vistas pela última
             vez), seu clã, pedidos de entrada em clãs e convites de clãs, seus 30&nbsp;avisos mais recentes no app (por
             exemplo, quem atacou você ou por onde alguém entrou no seu território) e os horários correspondentes, como o
@@ -261,8 +263,8 @@
             De cada saída, ele armazena, enquanto ela dura, quando ela começou, quando chegou a última localização, por
             quais territórios ela passou e quantas bombas você leva. Se ela terminar fora do seu terreno, ele guarda como
             (por exemplo, quem pegou você) até você voltar para lá. Quando você entra no território de outro jogador, ele
-            guarda por 10&nbsp;minutos que foi você e por onde; se uma barreira laser ou uma isca descobriu você, ele
-            guarda isso por 5&nbsp;minutos. Depois disso, ele exclui as duas informações, no mais tardar na próxima vez
+            guarda por 10&nbsp;minutos que foi você e por onde; se uma barreira laser ou uma isca descobriu você, ou se
+            você pegou um guarda, ele guarda isso por 5&nbsp;minutos. Depois disso, ele exclui as duas informações, no mais tardar na próxima vez
             que o mundo for aberto.
           </li>
           <li>
@@ -287,7 +289,7 @@
                 <strong>Ao vivo, o lado inteiro:</strong> enquanto você planta uma bomba em uma das construções desse lado;
                 numa conquista, enquanto você estiver no território desse lado a menos de 300&nbsp;metros de uma das torres
                 de defesa dele; numa saída, por 5&nbsp;minutos depois que você passar por uma das barreiras laser desse
-                lado ou sabotar uma das iscas dele; e numa saída, enquanto você estiver a até 300&nbsp;metros de alguém
+                lado, sabotar uma das iscas dele ou pegar um dos guardas dele; e numa saída, enquanto você estiver a até 300&nbsp;metros de alguém
                 desse lado que tenha ligado um radar (um radar funciona por 5&nbsp;minutos).
               </li>
               <li>
@@ -306,6 +308,17 @@
             você e pelo seu clã; a construção de outro jogador é vista por quem estiver a menos de 100&nbsp;metros dela ou
             a revelar com um drone. Depois disso, ela continua no mapa desse lado como foi vista pela última vez, mesmo que
             você já a tenha demolido.
+          </li>
+          <li>
+            <strong>Guardas:</strong> Os guardas andam por ruas e caminhos do OpenStreetMap. Nosso servidor baixa esses
+            caminhos da Overpass API, operada pela FOSSGIS e.V. na Alemanha, em trechos do mapa de algumas centenas de
+            metros em volta das áreas onde há guardas de serviço. A solicitação parte do servidor, não do seu celular, e
+            contém apenas o trecho do mapa: nenhum nome, nenhuma localização e nenhum identificador de jogador. No
+            máximo, a FOSSGIS pode concluir que alguém joga catch. naquela região. O servidor armazena os caminhos sem
+            relação com nenhum jogador. Seu clã vê os seus guardas junto com o caminho deles; outro lado vê um guarda
+            como vê uma construção (de perto, com um drone ou com um radar), mas não o caminho dele. Se, numa saída, um
+            guarda de outro lado perseguir você, o caminho dele, que o servidor armazena com o mundo, leva ao lugar onde
+            você esteve por último; poucos minutos depois, essa parte do caminho é excluída.
           </li>
           <li>
             <strong>Chat:</strong> Cada mundo tem um chat para todos os jogadores do mundo, um para cada clã e mensagens
@@ -389,6 +402,12 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a>.
           </li>
           <li>
+            A <strong>FOSSGIS e.V.</strong> (Alemanha) opera a Overpass API, da qual nosso servidor baixa os caminhos
+            para os guardas do Território, veja a seção 4&nbsp;g. A FOSSGIS recebe apenas trechos do mapa, nenhum dado
+            sobre você.
+            <a href="https://www.fossgis.de/datenschutzerkl%C3%A4rung/">Política de privacidade da FOSSGIS (em alemão)</a>
+          </li>
+          <li>
             O <strong>Google Play</strong> e a <strong>Apple</strong> (App Store, TestFlight) distribuem o app. Eles nos
             fornecem estatísticas agregadas sobre instalações e falhas; pelo TestFlight, também recebemos relatórios de
             falhas e o feedback que você mesmo envia. Aplicam-se as políticas de privacidade do
@@ -397,8 +416,8 @@
           </li>
         </ul>
         <p>
-          Esses prestadores de serviços têm sede nos EUA, por isso os dados também podem ser transferidos para lá. Segundo
-          os próprios prestadores, essas transferências se baseiam em garantias reconhecidas, como cláusulas contratuais
+          Com exceção da FOSSGIS, esses prestadores de serviços têm sede nos EUA, por isso os dados também podem ser
+          transferidos para lá. Segundo os próprios prestadores, essas transferências se baseiam em garantias reconhecidas, como cláusulas contratuais
           padrão ou o Data Privacy Framework; os detalhes estão nas políticas de privacidade deles.
         </p>
       </section>
