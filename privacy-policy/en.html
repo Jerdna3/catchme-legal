@@ -304,15 +304,18 @@
           </li>
           <li>
             <strong>Guards:</strong> Guards walk on streets and paths from OpenStreetMap. Our server loads these ways
-            from public servers of the Overpass API: from Private.coffee, a non-profit association in Austria, and, for
-            places in Switzerland and near its border, also from the Swiss OpenStreetMap Association (SOSM) in
-            Switzerland. It asks for map sections a few hundred meters wide around the areas where guards are on duty.
-            The request comes from the server, not from your phone, and contains only the map section: no name, no
-            location and no identifier of a player. At most, the operators can tell from it that someone plays catch. in
-            that area. The server stores the ways without any link to players. Your clan sees your guards together with
-            their way; another side sees a guard like a building (from close by, with a drone or with a radar), but not
-            its way. If a guard of another side chases you on a tour, its way, which the server stores with the world,
-            leads to the place where you last were; after a few minutes this part of the way is deleted again.
+            from public services that offer OpenStreetMap data: as ready-made map tiles from OpenFreeMap (Hungary,
+            delivered through Cloudflare's network) and, as a fallback, from VersaTiles (Germany); for places in
+            Switzerland and near its border first from the Overpass API server of the Swiss OpenStreetMap Association
+            (SOSM) in Switzerland; and as a last resort from the Overpass API server of Private.coffee, a non-profit
+            association in Austria. It asks for map sections from a few hundred meters to a few kilometers wide around
+            the areas where guards are on duty. The request comes from the server, not from your phone, and contains
+            only the map section: no name, no location and no identifier of a player. At most, the operators can tell
+            from it that someone plays catch. in that area. The server stores the ways without any link to players. Your
+            clan sees your guards together with their way; another side sees a guard like a building (from close by,
+            with a drone or with a radar), but not its way. If a guard of another side chases you on a tour, its way,
+            which the server stores with the world, leads to the place where you last were; after a few minutes this
+            part of the way is deleted again.
           </li>
           <li>
             <strong>Chat:</strong> Every world has a chat for all players of the world, one for each clan and direct
@@ -393,9 +396,23 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a> apply.
           </li>
           <li>
+            <strong>OpenFreeMap</strong> (Hyperknot Software Kft., Hungary) provides ready-made map tiles from
+            OpenStreetMap, from which our server reads the ways for the guards in Turf, see section&nbsp;4&nbsp;g. The
+            tiles are delivered through Cloudflare's network (Cloudflare, Inc., USA). OpenFreeMap and Cloudflare receive
+            only map sections, no data about you.
+            <a href="https://openfreemap.org/privacy/">OpenFreeMap's privacy policy</a>
+          </li>
+          <li>
+            <strong>VersaTiles</strong> (an open-source project from Germany) provides such map tiles as well; our
+            server loads the ways from it when OpenFreeMap does not answer, see section&nbsp;4&nbsp;g. VersaTiles
+            receives only map sections, no data about you.
+            <a href="https://docs.versatiles.org/guides/use_tiles_versatiles_org.html">VersaTiles' notes on using its server</a>
+          </li>
+          <li>
             <strong>Private.coffee</strong> (Private.coffee – Verein zur Förderung von Privatsphäre und digitaler
-            Souveränität, Austria) runs a server of the Overpass API, from which our server loads the ways for the guards
-            in Turf, see section 4&nbsp;g. Private.coffee receives only map sections, no data about you.
+            Souveränität, Austria) runs a server of the Overpass API, from which our server loads the ways for the
+            guards in Turf when the other services do not answer, see section&nbsp;4&nbsp;g. Private.coffee receives
+            only map sections, no data about you.
             <a href="https://overpass.private.coffee/#privacy">Private.coffee's privacy policy for this service</a>
           </li>
           <li>
@@ -413,7 +430,8 @@
           </li>
         </ul>
         <p>
-          Except for Private.coffee (Austria) and SOSM (Switzerland), these service providers are based in the USA, so
+          Except for OpenFreeMap (Hungary), VersaTiles (Germany), Private.coffee (Austria) and SOSM (Switzerland), these
+          service providers are based in the USA, as is Cloudflare, through which OpenFreeMap delivers its tiles; so
           data may also be transferred there. According to the providers, such transfers rely on recognized safeguards
           such as standard contractual clauses or the Data Privacy Framework; details are in their privacy policies.
         </p>

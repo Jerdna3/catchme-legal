@@ -316,16 +316,19 @@
           </li>
           <li>
             <strong>Guardias:</strong> Los guardias caminan por calles y caminos de OpenStreetMap. Nuestro servidor
-            descarga esos caminos de servidores públicos de la Overpass API: de Private.coffee, una asociación sin fines
-            de lucro de Austria, y, para lugares en Suiza y cerca de su frontera, también de la Swiss OpenStreetMap
-            Association (SOSM), en Suiza. Pide secciones del mapa de unos cientos de metros alrededor de las zonas donde
-            hay guardias de servicio. La solicitud sale del servidor, no de tu celular, y solo contiene la sección del
-            mapa: ningún nombre, ninguna ubicación y ningún identificador de un jugador. Como mucho, los operadores
-            pueden deducir de ella que alguien juega a catch. en esa zona. El servidor guarda los caminos sin relación
-            con ningún jugador. Tu clan ve a tus guardias junto con su camino; otro lado ve a un guardia como a un
-            edificio (de cerca, con un dron o con un radar), pero no su camino. Si en una salida te persigue un guardia
-            de otro lado, su camino, que el servidor guarda con el mundo, lleva al lugar donde estuviste por última vez;
-            a los pocos minutos, esa parte del camino se elimina.
+            descarga esos caminos de servicios públicos que ofrecen datos de OpenStreetMap: como mosaicos de mapa ya
+            listos de OpenFreeMap (Hungría, entregados a través de la red de Cloudflare) y, como respaldo, de VersaTiles
+            (Alemania); para lugares en Suiza y cerca de su frontera, primero del servidor de la Overpass API de la
+            Swiss OpenStreetMap Association (SOSM), en Suiza; y como último recurso, del servidor de la Overpass API de
+            Private.coffee, una asociación sin fines de lucro de Austria. Pide secciones del mapa de entre unos cientos
+            de metros y unos pocos kilómetros alrededor de las zonas donde hay guardias de servicio. La solicitud sale
+            del servidor, no de tu celular, y solo contiene la sección del mapa: ningún nombre, ninguna ubicación y
+            ningún identificador de un jugador. Como mucho, los operadores pueden deducir de ella que alguien juega a
+            catch. en esa zona. El servidor guarda los caminos sin relación con ningún jugador. Tu clan ve a tus
+            guardias junto con su camino; otro lado ve a un guardia como a un edificio (de cerca, con un dron o con un
+            radar), pero no su camino. Si en una salida te persigue un guardia de otro lado, su camino, que el servidor
+            guarda con el mundo, lleva al lugar donde estuviste por última vez; a los pocos minutos, esa parte del
+            camino se elimina.
           </li>
           <li>
             <strong>Chat:</strong> Cada mundo tiene un chat para todos los jugadores del mundo, uno para cada clan y
@@ -409,10 +412,23 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a>.
           </li>
           <li>
+            <strong>OpenFreeMap</strong> (Hyperknot Software Kft., Hungría) ofrece mosaicos de mapa ya listos con datos
+            de OpenStreetMap, de los que nuestro servidor lee los caminos para los guardias de Territorio, ver
+            sección&nbsp;4&nbsp;g. Los mosaicos llegan a través de la red de Cloudflare (Cloudflare, Inc., Estados
+            Unidos). OpenFreeMap y Cloudflare solo reciben secciones del mapa, ningún dato sobre ti.
+            <a href="https://openfreemap.org/privacy/">Política de privacidad de OpenFreeMap (en inglés)</a>
+          </li>
+          <li>
+            <strong>VersaTiles</strong> (un proyecto de código abierto de Alemania) también ofrece esos mosaicos;
+            nuestro servidor descarga de ahí los caminos cuando OpenFreeMap no responde, ver sección&nbsp;4&nbsp;g.
+            VersaTiles solo recibe secciones del mapa, ningún dato sobre ti.
+            <a href="https://docs.versatiles.org/guides/use_tiles_versatiles_org.html">Indicaciones de VersaTiles sobre el uso de su servidor (en inglés)</a>
+          </li>
+          <li>
             <strong>Private.coffee</strong> (Private.coffee – Verein zur Förderung von Privatsphäre und digitaler
             Souveränität, Austria) opera un servidor de la Overpass API, del que nuestro servidor descarga los caminos
-            para los guardias de Territorio, ver sección 4&nbsp;g. Private.coffee solo recibe secciones del mapa, ningún
-            dato sobre ti.
+            para los guardias de Territorio cuando los otros servicios no responden, ver sección&nbsp;4&nbsp;g.
+            Private.coffee solo recibe secciones del mapa, ningún dato sobre ti.
             <a href="https://overpass.private.coffee/#privacy">Política de privacidad de Private.coffee para este servicio (en inglés)</a>
           </li>
           <li>
@@ -430,10 +446,11 @@
           </li>
         </ul>
         <p>
-          Salvo Private.coffee (Austria) y SOSM (Suiza), estos proveedores de servicios tienen su sede en Estados
-          Unidos, por lo que los datos también pueden transferirse allí. Según los propios proveedores, estas
-          transferencias se basan en garantías reconocidas, como las cláusulas contractuales tipo o el Data Privacy
-          Framework; los detalles figuran en sus políticas de privacidad.
+          Salvo OpenFreeMap (Hungría), VersaTiles (Alemania), Private.coffee (Austria) y SOSM (Suiza), estos proveedores
+          de servicios tienen su sede en Estados Unidos, al igual que Cloudflare, a través de la cual OpenFreeMap
+          entrega sus mosaicos, por lo que los datos también pueden transferirse allí. Según los propios proveedores,
+          estas transferencias se basan en garantías reconocidas, como las cláusulas contractuales tipo o el Data
+          Privacy Framework; los detalles figuran en sus políticas de privacidad.
         </p>
       </section>
 

@@ -311,16 +311,18 @@
           </li>
           <li>
             <strong>Guardas:</strong> Os guardas andam por ruas e caminhos do OpenStreetMap. Nosso servidor baixa esses
-            caminhos de servidores públicos da Overpass API: da Private.coffee, uma associação sem fins lucrativos da
-            Áustria, e, para lugares na Suíça e perto da sua fronteira, também da Swiss OpenStreetMap Association
-            (SOSM), na Suíça. Ele pede trechos do mapa de algumas centenas de metros em volta das áreas onde há guardas
-            de serviço. A solicitação parte do servidor, não do seu celular, e contém apenas o trecho do mapa: nenhum
-            nome, nenhuma localização e nenhum identificador de jogador. No máximo, os operadores podem concluir que
-            alguém joga catch. naquela região. O servidor armazena os caminhos sem relação com nenhum jogador. Seu clã
-            vê os seus guardas junto com o caminho deles; outro lado vê um guarda como vê uma construção (de perto, com
-            um drone ou com um radar), mas não o caminho dele. Se, numa saída, um guarda de outro lado perseguir você, o
-            caminho dele, que o servidor armazena com o mundo, leva ao lugar onde você esteve por último; poucos minutos
-            depois, essa parte do caminho é excluída.
+            caminhos de serviços públicos que oferecem dados do OpenStreetMap: como blocos de mapa prontos da
+            OpenFreeMap (Hungria, entregues pela rede da Cloudflare) e, como reserva, da VersaTiles (Alemanha); para
+            lugares na Suíça e perto da sua fronteira, primeiro do servidor da Overpass API da Swiss OpenStreetMap
+            Association (SOSM), na Suíça; e, como último recurso, do servidor da Overpass API da Private.coffee, uma
+            associação sem fins lucrativos da Áustria. Ele pede trechos do mapa de algumas centenas de metros até poucos
+            quilômetros em volta das áreas onde há guardas de serviço. A solicitação parte do servidor, não do seu
+            celular, e contém apenas o trecho do mapa: nenhum nome, nenhuma localização e nenhum identificador de
+            jogador. No máximo, os operadores podem concluir que alguém joga catch. naquela região. O servidor armazena
+            os caminhos sem relação com nenhum jogador. Seu clã vê os seus guardas junto com o caminho deles; outro lado
+            vê um guarda como vê uma construção (de perto, com um drone ou com um radar), mas não o caminho dele. Se,
+            numa saída, um guarda de outro lado perseguir você, o caminho dele, que o servidor armazena com o mundo,
+            leva ao lugar onde você esteve por último; poucos minutos depois, essa parte do caminho é excluída.
           </li>
           <li>
             <strong>Chat:</strong> Cada mundo tem um chat para todos os jogadores do mundo, um para cada clã e mensagens
@@ -404,10 +406,23 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a>.
           </li>
           <li>
+            A <strong>OpenFreeMap</strong> (Hyperknot Software Kft., Hungria) oferece blocos de mapa prontos com dados
+            do OpenStreetMap, dos quais nosso servidor lê os caminhos para os guardas do Território, veja a
+            seção&nbsp;4&nbsp;g. Os blocos chegam pela rede da Cloudflare (Cloudflare, Inc., EUA). A OpenFreeMap e a
+            Cloudflare recebem apenas trechos do mapa, nenhum dado sobre você.
+            <a href="https://openfreemap.org/privacy/">Política de privacidade da OpenFreeMap (em inglês)</a>
+          </li>
+          <li>
+            A <strong>VersaTiles</strong> (um projeto de código aberto da Alemanha) também oferece esses blocos; nosso
+            servidor baixa os caminhos de lá quando a OpenFreeMap não responde, veja a seção&nbsp;4&nbsp;g. A VersaTiles
+            recebe apenas trechos do mapa, nenhum dado sobre você.
+            <a href="https://docs.versatiles.org/guides/use_tiles_versatiles_org.html">Orientações da VersaTiles sobre o uso do servidor dela (em inglês)</a>
+          </li>
+          <li>
             A <strong>Private.coffee</strong> (Private.coffee – Verein zur Förderung von Privatsphäre und digitaler
             Souveränität, Áustria) opera um servidor da Overpass API, do qual nosso servidor baixa os caminhos para os
-            guardas do Território, veja a seção 4&nbsp;g. A Private.coffee recebe apenas trechos do mapa, nenhum dado
-            sobre você.
+            guardas do Território quando os outros serviços não respondem, veja a seção&nbsp;4&nbsp;g. A Private.coffee
+            recebe apenas trechos do mapa, nenhum dado sobre você.
             <a href="https://overpass.private.coffee/#privacy">Política de privacidade da Private.coffee para este serviço (em inglês)</a>
           </li>
           <li>
@@ -425,10 +440,11 @@
           </li>
         </ul>
         <p>
-          Com exceção da Private.coffee (Áustria) e da SOSM (Suíça), esses prestadores de serviços têm sede nos EUA, por
-          isso os dados também podem ser transferidos para lá. Segundo os próprios prestadores, essas transferências se
-          baseiam em garantias reconhecidas, como cláusulas contratuais padrão ou o Data Privacy Framework; os detalhes
-          estão nas políticas de privacidade deles.
+          Com exceção da OpenFreeMap (Hungria), da VersaTiles (Alemanha), da Private.coffee (Áustria) e da SOSM (Suíça),
+          esses prestadores de serviços têm sede nos EUA, assim como a Cloudflare, pela qual a OpenFreeMap entrega seus
+          blocos; por isso os dados também podem ser transferidos para lá. Segundo os próprios prestadores, essas
+          transferências se baseiam em garantias reconhecidas, como cláusulas contratuais padrão ou o Data Privacy
+          Framework; os detalhes estão nas políticas de privacidade deles.
         </p>
       </section>
 

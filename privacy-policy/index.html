@@ -315,16 +315,19 @@
           </li>
           <li>
             <strong>Wächter:</strong> Wächter laufen auf Strassen und Wegen aus OpenStreetMap. Diese Wege lädt unser
-            Server bei öffentlichen Servern der Overpass API: bei Private.coffee, einem gemeinnützigen Verein in
-            Österreich, und für Orte in der Schweiz und nahe ihrer Grenze auch bei der Swiss OpenStreetMap Association
-            (SOSM) in der Schweiz. Er fragt nach Kartenausschnitten von einigen hundert Metern rund um die Gebiete, in
-            denen Wächter unterwegs sind. Die Anfrage kommt vom Server, nicht von deinem Handy, und enthält nur den
-            Kartenausschnitt: keinen Namen, keinen Standort und keine Kennung eines Spielers. Die Betreiber können
-            daraus höchstens schliessen, dass in dieser Gegend jemand catch. spielt. Der Server speichert die Wege ohne
-            Bezug zu Spielern. Deine Wächter sieht dein Clan samt ihrem Weg; eine andere Seite sieht einen Wächter wie
-            ein Gebäude (aus der Nähe, mit einer Drohne oder einem Radar), aber nicht seinen Weg. Jagt dich auf einer
-            Tour ein fremder Wächter, führt sein Weg, den der Server mit der Welt speichert, zu der Stelle, an der du
-            zuletzt warst; nach wenigen Minuten ist dieser Teil des Weges wieder gelöscht.
+            Server bei öffentlichen Diensten, die Daten von OpenStreetMap anbieten: als fertige Kartenkacheln bei
+            OpenFreeMap (Ungarn, ausgeliefert über das Netz von Cloudflare) und ersatzweise bei VersaTiles
+            (Deutschland), für Orte in der Schweiz und nahe ihrer Grenze zuerst beim Server der Overpass API der Swiss
+            OpenStreetMap Association (SOSM) in der Schweiz und als letzte Reserve beim Server der Overpass API von
+            Private.coffee, einem gemeinnützigen Verein in Österreich. Er fragt nach Kartenausschnitten von einigen
+            hundert Metern bis zu wenigen Kilometern rund um die Gebiete, in denen Wächter unterwegs sind. Die Anfrage
+            kommt vom Server, nicht von deinem Handy, und enthält nur den Kartenausschnitt: keinen Namen, keinen
+            Standort und keine Kennung eines Spielers. Die Betreiber können daraus höchstens schliessen, dass in dieser
+            Gegend jemand catch. spielt. Der Server speichert die Wege ohne Bezug zu Spielern. Deine Wächter sieht dein
+            Clan samt ihrem Weg; eine andere Seite sieht einen Wächter wie ein Gebäude (aus der Nähe, mit einer Drohne
+            oder einem Radar), aber nicht seinen Weg. Jagt dich auf einer Tour ein fremder Wächter, führt sein Weg, den
+            der Server mit der Welt speichert, zu der Stelle, an der du zuletzt warst; nach wenigen Minuten ist dieser
+            Teil des Weges wieder gelöscht.
           </li>
           <li>
             <strong>Chat:</strong> In jeder Welt gibt es einen Chat für alle Spieler der Welt, einen für jeden Clan und
@@ -412,10 +415,23 @@
             <a href="https://www.apple.com/legal/privacy/">Apple</a>.
           </li>
           <li>
+            <strong>OpenFreeMap</strong> (Hyperknot Software Kft., Ungarn) stellt fertige Kartenkacheln aus
+            OpenStreetMap bereit, aus denen unser Server die Wege für die Wächter in Revier liest, siehe
+            Abschnitt&nbsp;4&nbsp;g. Die Kacheln kommen über das Netz von Cloudflare (Cloudflare, Inc., USA).
+            OpenFreeMap und Cloudflare erhalten dabei nur Kartenausschnitte, keine Daten über dich.
+            <a href="https://openfreemap.org/privacy/">Datenschutzerklärung von OpenFreeMap (auf Englisch)</a>
+          </li>
+          <li>
+            <strong>VersaTiles</strong> (ein Open-Source-Projekt aus Deutschland) stellt ebenfalls solche Kartenkacheln
+            bereit; dort lädt unser Server die Wege, wenn OpenFreeMap nicht antwortet, siehe Abschnitt&nbsp;4&nbsp;g.
+            VersaTiles erhält dabei nur Kartenausschnitte, keine Daten über dich.
+            <a href="https://docs.versatiles.org/guides/use_tiles_versatiles_org.html">Hinweise von VersaTiles zur Nutzung ihres Servers (auf Englisch)</a>
+          </li>
+          <li>
             <strong>Private.coffee</strong> (Private.coffee – Verein zur Förderung von Privatsphäre und digitaler
             Souveränität, Österreich) betreibt einen Server der Overpass API, bei dem unser Server die Wege für die
-            Wächter in Revier lädt, siehe Abschnitt 4&nbsp;g. Private.coffee erhält dabei nur Kartenausschnitte, keine
-            Daten über dich.
+            Wächter in Revier lädt, wenn die anderen Dienste nicht antworten, siehe Abschnitt&nbsp;4&nbsp;g.
+            Private.coffee erhält dabei nur Kartenausschnitte, keine Daten über dich.
             <a href="https://overpass.private.coffee/#privacy">Datenschutzerklärung von Private.coffee für diesen Dienst (auf Englisch)</a>
           </li>
           <li>
@@ -433,10 +449,11 @@
           </li>
         </ul>
         <p>
-          Bis auf Private.coffee (Österreich) und SOSM (Schweiz) haben diese Dienstleister ihren Sitz in den USA, Daten
-          können deshalb auch dorthin übermittelt werden. Die Anbieter stützen solche Übermittlungen nach eigenen
-          Angaben auf anerkannte Garantien wie Standardvertragsklauseln oder das Data Privacy Framework; Einzelheiten
-          stehen in ihren Datenschutzerklärungen.
+          Bis auf OpenFreeMap (Ungarn), VersaTiles (Deutschland), Private.coffee (Österreich) und SOSM (Schweiz) haben
+          diese Dienstleister ihren Sitz in den USA, ebenso Cloudflare, über das OpenFreeMap ausliefert; Daten können
+          deshalb auch dorthin übermittelt werden. Die Anbieter stützen solche Übermittlungen nach eigenen Angaben auf
+          anerkannte Garantien wie Standardvertragsklauseln oder das Data Privacy Framework; Einzelheiten stehen in
+          ihren Datenschutzerklärungen.
         </p>
       </section>
 
