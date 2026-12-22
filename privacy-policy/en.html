@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./es.html">Español</a> · <a href="./pt.html">Português</a></p>
       <div class="meta">
         <div><strong>Effective from:</strong> October 28, 2026</div>
-        <div><strong>Last updated:</strong> December 21, 2026</div>
+        <div><strong>Last updated:</strong> December 22, 2026</div>
       </div>
     </header>
 
@@ -294,7 +294,8 @@
             </ul>
             On your own ground and your clan's, you can be seen on a tour only while you are planting a bomb, and on an
             attacker's radar. Whoever sees you also sees your name. In disguise, only those within 50&nbsp;meters of you
-            see you, and without your name. Whoever catches you always learns it.
+            see you, and without your name. Whoever catches you always learns it. If one of a side's guards goes after
+            you, that side can also tell roughly where you are from its way (see "Guards" below).
           </li>
           <li>
             <strong>What they don't see:</strong> Your resources, buildings and tripwires are seen only by you
@@ -313,9 +314,13 @@
             only the map section: no name, no location and no identifier of a player. At most, the operators can tell
             from it that someone plays catch. in that area. The server stores the ways without any link to players. Your
             clan sees your guards together with their way; another side sees a guard like a building (from close by,
-            with a drone or with a radar), but not its way. If a guard of another side chases you on a tour, its way,
-            which the server stores with the world, leads to the place where you last were; after a few minutes this
-            part of the way is deleted again.
+            with a drone or with a radar), but not its way. If you come onto another side's turf on a tour, that side's
+            nearest free guard goes to the place where you came in (not while you are in disguise). A guard of another
+            side goes after you up to 600&nbsp;meters away if its side sees you on the map (see "Who sees your
+            location") or if it sees you itself from close by, as a player of its side would in its place: from at most
+            50&nbsp;meters. Its way, which the server stores with the world, then leads to the place where you last were
+            and appears at once on the phones of its side. From it, they can tell roughly where you are, even if they
+            don't see you themselves. After a few minutes this part of the way is deleted again.
           </li>
           <li>
             <strong>Chat:</strong> Every world has a chat for all players of the world, one for each clan and direct

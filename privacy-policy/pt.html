@@ -18,7 +18,7 @@
       <p class="lang-switch"><a href="./">Deutsch</a> · <a href="./en.html">English</a> · <a href="./es.html">Español</a></p>
       <div class="meta">
         <div><strong>Em vigor desde:</strong> 28 de outubro de 2026</div>
-        <div><strong>Última atualização:</strong> 21 de dezembro de 2026</div>
+        <div><strong>Última atualização:</strong> 22 de dezembro de 2026</div>
       </div>
     </header>
 
@@ -301,7 +301,9 @@
             </ul>
             Numa saída, no seu próprio terreno e no do seu clã, só é possível ver você enquanto você planta uma bomba e no
             radar de um atacante. Quem vê você também vê o seu nome. Com um disfarce, só vê você quem estiver a até
-            50&nbsp;metros, e sem o seu nome. Quem pega você sempre fica sabendo o seu nome.
+            50&nbsp;metros, e sem o seu nome. Quem pega você sempre fica sabendo o seu nome. Se um dos guardas de um lado
+            perseguir você, esse lado também sabe mais ou menos onde você está pelo caminho do guarda (veja “Guardas”
+            mais abaixo).
           </li>
           <li>
             <strong>O que eles não veem:</strong> Seus recursos, construções e barreiras laser só são vistos por
@@ -321,8 +323,13 @@
             jogador. No máximo, os operadores podem concluir que alguém joga catch. naquela região. O servidor armazena
             os caminhos sem relação com nenhum jogador. Seu clã vê os seus guardas junto com o caminho deles; outro lado
             vê um guarda como vê uma construção (de perto, com um drone ou com um radar), mas não o caminho dele. Se,
-            numa saída, um guarda de outro lado perseguir você, o caminho dele, que o servidor armazena com o mundo,
-            leva ao lugar onde você esteve por último; poucos minutos depois, essa parte do caminho é excluída.
+            numa saída, você entrar no território de outro lado, o guarda livre mais próximo desse lado vai até o lugar
+            por onde você entrou (não se você estiver com disfarce). Um guarda de outro lado persegue você até
+            600&nbsp;metros de distância se o lado dele vê você no mapa (veja “Quem vê sua localização”) ou se ele mesmo
+            vê você de perto, como um jogador do lado dele veria no lugar dele: a no máximo 50&nbsp;metros. O caminho
+            dele, que o servidor armazena com o mundo, leva então ao lugar onde você esteve por último e aparece na hora
+            nos celulares do lado dele. Por ele, esse lado sabe mais ou menos onde você está, mesmo sem ver você. Poucos
+            minutos depois, essa parte do caminho é excluída.
           </li>
           <li>
             <strong>Chat:</strong> Cada mundo tem um chat para todos os jogadores do mundo, um para cada clã e mensagens
