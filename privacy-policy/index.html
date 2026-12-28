@@ -48,9 +48,9 @@
             <li>
               Das Dauerspiel <strong>Revier</strong> (Beta) läuft über Wochen. Dafür speichert der Server dauerhaft ein
               Konto aus einer zufälligen Kennung, deinen Spielernamen, den Ort deiner Basis und dein Revier. Die anderen
-              Spieler deiner Welt sehen Name, Basis und Revier; einer öffentlichen Welt kann jeder beitreten. Auf einer
-              Eroberung oder einer Sabotage-Tour schickt die App deinen Standort auch mit dem Handy in der Tasche an den
-              Server, und Gegner können dich dann nach den Spielregeln sehen (siehe Abschnitt 4&nbsp;g).
+              Spieler deiner Welt sehen Name, Basis, Revier und Einkommen; einer öffentlichen Welt kann jeder beitreten.
+              Auf einer Eroberung oder einer Sabotage-Tour schickt die App deinen Standort auch mit dem Handy in der
+              Tasche an den Server, und Gegner können dich dann nach den Spielregeln sehen (siehe Abschnitt 4&nbsp;g).
             </li>
             <li>
               In Revier gibt es einen <strong>Chat</strong>; Nachrichten speichert der Server 30&nbsp;Tage. Erlaubst du
@@ -85,10 +85,10 @@
         <p>
           <strong>Revier</strong> (Beta) ist ein Dauerspiel ohne Runden: Du setzt auf der Karte eine Basis, und das Land
           darum ist dein Revier. Auf einer Eroberung läufst du einen Bogen, und die Fläche, die er einschliesst, kommt
-          dazu. Auf einer Sabotage-Tour legst du im Spiel Bomben an die Gebäude anderer Spieler. Gespielt wird in einer
-          Welt mit bis zu 100&nbsp;Spielern, in die man über einen Einladungslink oder ihren Code kommt. Macht der
-          Gründer die Welt öffentlich, kann jeder beitreten. In jeder Welt gibt es einen
-          Chat für alle, einen für jeden Clan und Direktnachrichten. Auf Wunsch meldet dir dein Handy wichtige
+          dazu. Auf einer Sabotage-Tour legst du im Spiel Bomben an die Gebäude anderer Spieler oder zapfst ihre
+          Fördertürme an. Gespielt wird in einer Welt mit bis zu 100&nbsp;Spielern, in die man über einen Einladungslink
+          oder ihren Code kommt. Macht der Gründer die Welt öffentlich, kann jeder beitreten. In jeder Welt gibt es
+          einen Chat für alle, einen für jeden Clan und Direktnachrichten. Auf Wunsch meldet dir dein Handy wichtige
           Ereignisse, etwa einen Angriff, auch wenn die App geschlossen ist. Weil Revier über Wochen läuft, muss der
           Server sich dafür mehr merken als für eine Runde (siehe Abschnitt 4&nbsp;g).
         </p>
@@ -228,13 +228,13 @@
           <li>
             <strong>Was dauerhaft gespeichert wird:</strong> dein Spielername, deine Farbe, deine Welt (auch, ob sie
             öffentlich ist), der Ort deiner Basis, die Flächen deines Reviers, deine Ressourcen, Gebäude, Raketen,
-            Drohnen und Bomben, deine Gadgets (den Vorrat, aufgestellte Lichtschranken mit dem Ort ihrer beiden Pfosten
-            und Attrappen), deine Wächter (ihr Gebiet und der Weg, den sie gerade gehen), welche Gebäude anderer Spieler
-            du oder dein Clan entdeckt habt (Art, Ort, Besitzer und wann ihr sie zuletzt gesehen habt), dein Clan,
-            Anfragen an Clans und Einladungen von Clans, deine neuesten 30&nbsp;Meldungen in der App (zum Beispiel wer
-            dich angegriffen hat oder wo jemand in dein Revier gekommen ist) und die Zeitpunkte dazu, etwa wann du
-            beigetreten bist, wann du deine Basis zuletzt verschoben hast und wann ein Radar oder eine Verkleidung
-            endet.
+            Drohnen, Bomben und dein Zapfhahn, deine Gadgets (den Vorrat, aufgestellte Lichtschranken mit dem Ort
+            ihrer beiden Pfosten und Attrappen), deine Wächter (ihr Gebiet und der Weg, den sie gerade gehen), deine
+            Pipelines (siehe „Pipelines“ weiter unten), welche Gebäude anderer Spieler du oder dein Clan entdeckt habt
+            (Art, Ort, Besitzer und wann ihr sie zuletzt gesehen habt), dein Clan, Anfragen an Clans und Einladungen von
+            Clans, deine neuesten 30&nbsp;Meldungen in der App (zum Beispiel wer dich angegriffen hat oder wo jemand in
+            dein Revier gekommen ist) und die Zeitpunkte dazu, etwa wann du beigetreten bist, wann du deine Basis
+            zuletzt verschoben hast und wann ein Radar oder eine Verkleidung endet.
           </li>
           <li>
             <strong>Kisten:</strong> Kisten gehören niemandem allein: Sie liegen in deiner Welt, und alle ihre Spieler
@@ -260,27 +260,30 @@
           </li>
           <li>
             <strong>Was der Server von einer Tour speichert:</strong> Von einer Eroberung speichert er deine letzte
-            Position und den offenen Bogen, also das Stück Weg, seit du dein Revier verlassen hast. Den Bogen löscht er,
-            sobald er geschlossen ist, und beides, wenn die Eroberung endet. Gespeichert bleibt die eroberte Fläche. Hat
-            das Handy unterwegs keine Verbindung, merkt sich die App die Wegpunkte und schickt sie nach. Von einer
-            Sabotage-Tour speichert er keinen Weg: Die neuesten Messungen liegen nur im Arbeitsspeicher. Zu jeder Tour
-            speichert er, solange sie läuft, wann sie begonnen hat, wann zuletzt ein Standort ankam, durch wessen Reviere
-            sie geführt hat und wie viele Bomben du dabeihast. Endet sie ausserhalb deines Landes, merkt er sich, wie
-            (zum Beispiel wer dich gefangen hat), bis du zurück auf eigenem Land bist. Kommst du in ein fremdes Revier,
-            merkt er sich für 10&nbsp;Minuten, dass du es warst und an welcher Stelle; hat dich eine Lichtschranke oder
-            eine Attrappe entdeckt, merkt er sich das für 5&nbsp;Minuten. Danach löscht er beides, spätestens wenn die
-            Welt das nächste Mal geöffnet wird.
+            Position und den offenen Bogen, also deinen Weg ausserhalb deines Reviers, seit du es verlassen hast (auch,
+            wenn er über ein anderes, getrenntes Stück deines Reviers weiterführt). Den Bogen löscht er, sobald er
+            geschlossen ist, und beides, wenn die Eroberung endet. Gespeichert bleibt die eroberte Fläche. Hat das Handy
+            unterwegs keine Verbindung, merkt sich die App die Wegpunkte und schickt sie nach. Von einer Sabotage-Tour
+            speichert er keinen Weg, ausser du zapfst einen Förderturm an (siehe „Pipelines“ weiter unten): Die neuesten
+            Messungen liegen nur im Arbeitsspeicher. Zu jeder Tour speichert er, solange sie läuft, wann sie begonnen
+            hat, wann zuletzt ein Standort ankam, durch wessen Reviere sie geführt hat und was du dabeihast (Bomben,
+            Zapfhahn). Endet sie ausserhalb deines Landes, merkt er sich, wie (zum Beispiel wer dich gefangen hat), bis
+            du zurück auf eigenem Land bist. Kommst du in ein fremdes Revier, merkt er sich für 10&nbsp;Minuten, dass du
+            es warst und an welcher Stelle; hat dich eine Lichtschranke oder eine Attrappe entdeckt, merkt er sich das
+            für 5&nbsp;Minuten. Danach löscht er beides, spätestens wenn die Welt das nächste Mal geöffnet wird.
           </li>
           <li>
             <strong>Was die anderen Spieler deiner Welt sehen:</strong> deinen Spielernamen, deine Farbe, den Ort deiner
-            Basis, dein Revier, deinen Clan und umkämpfte Flächen. Meldungen nennen Namen, zum Beispiel wer angegriffen,
-            verteidigt oder jemanden gefangen hat. Kommst du auf einer Tour in das Revier eines anderen Spielers,
-            bekommen der Besitzer und sein Clan eine Meldung ohne deinen Namen, und ihre Karte zeigt 10&nbsp;Minuten
-            lang einen Kreis um die Stelle, an der du hereingekommen bist. In der Meldung bleibt die Stelle ohne deinen
-            Namen stehen, bis neuere Meldungen sie verdrängen. Auch das Revier selbst zeigt, wo du unterwegs warst. Setz
-            deine Basis darum besser nicht bei dir zu Hause, vor allem nicht in einer öffentlichen Welt. Du kannst sie
-            später verschieben, höchstens alle 7&nbsp;Tage und nur innerhalb deines eigenen Reviers; wer den alten Ort
-            schon gesehen hat, kennt ihn aber.
+            Basis, dein Revier, deinen Clan, umkämpfte Flächen, wie viele Ressourcen du und dein Clan am Tag einnehmen
+            (ohne Beute aus Pipelines, und ohne Abzug, wenn euch jemand anzapft) und 24&nbsp;Stunden lang, wo eine
+            Rakete eingeschlagen ist (ohne Namen). Meldungen nennen Namen, zum Beispiel wer angegriffen, verteidigt oder
+            jemanden gefangen hat. Kommst du auf einer Tour in das Revier eines anderen Spielers, bekommen der Besitzer
+            und sein Clan eine Meldung ohne deinen Namen, und ihre Karte zeigt 10&nbsp;Minuten lang einen Kreis um die
+            Stelle, an der du hereingekommen bist. In der Meldung bleibt die Stelle ohne deinen Namen stehen, bis neuere
+            Meldungen sie verdrängen. Auch das Revier selbst zeigt, wo du unterwegs warst. Setz deine Basis darum besser
+            nicht bei dir zu Hause, vor allem nicht in einer öffentlichen Welt. Du kannst sie später verschieben,
+            höchstens alle 7&nbsp;Tage und nur innerhalb deines eigenen Reviers; wer den alten Ort schon gesehen hat,
+            kennt ihn aber.
           </li>
           <li>
             <strong>Öffentliche Welten:</strong> Einer Welt kann zuerst nur beitreten, wer ihren Einladungslink oder
@@ -322,10 +325,22 @@
             (siehe „Wächter“ weiter unten).
           </li>
           <li>
-            <strong>Was sie nicht sehen:</strong> Deine Ressourcen, Gebäude und Lichtschranken sehen nur du und
-            dein Clan; ein fremdes Gebäude sieht, wer näher als 100&nbsp;Meter davorsteht oder es mit einer Drohne
-            aufdeckt. Danach bleibt es auf der Karte dieser Seite, so wie sie es zuletzt gesehen hat, auch wenn du es
-            inzwischen abgerissen hast.
+            <strong>Was sie nicht sehen:</strong> Wie viele Ressourcen du hast, deine Gebäude und deine Lichtschranken
+            sehen nur du und dein Clan; ein fremdes Gebäude sieht, wer näher als 100&nbsp;Meter davorsteht oder es mit
+            einer Drohne aufdeckt. Danach bleibt es auf der Karte dieser Seite, so wie sie es zuletzt gesehen hat, auch
+            wenn du es inzwischen abgerissen hast.
+          </li>
+          <li>
+            <strong>Pipelines:</strong> Zapfst du auf einer Sabotage-Tour den Förderturm einer anderen Seite an, wird
+            dein Weg nach Hause zur Pipeline. Der Server speichert dafür ab dem Anzapfen eine grobe Linie: den
+            Förderturm, höchstens alle 5&nbsp;Minuten einen Punkt deines Weges und die Stelle, an der du auf das Land
+            deiner Seite kommst. Wirst du vorher gefangen oder endet die Tour vorher, löscht er sie. Sonst bleibt sie
+            gespeichert, solange die Pipeline steht, also bis die andere Seite sie am Förderturm abklemmt oder eines
+            ihrer Enden wegfällt (zum Beispiel weil der Förderturm weg ist oder das Land an ihrem Ende nicht mehr deiner
+            Seite gehört). Dein Clan sieht die ganze Linie mit deinem Namen. Die andere Seite bekommt keine Meldung und
+            sieht nur die Stücke, an denen jemand von ihr höchstens 20&nbsp;Meter entfernt vorbeigekommen ist, nie
+            deinen Namen. Folgt sie der Linie, sieht sie aber ungefähr, wo du gegangen bist und in welches Revier du
+            zurückgekehrt bist.
           </li>
           <li>
             <strong>Wächter:</strong> Wächter laufen auf Strassen und Wegen aus OpenStreetMap. Diese Wege lädt unser
@@ -490,13 +505,14 @@
           <li>
             <strong>Game-Server, Revier:</strong> Konto und Spielstand (siehe Abschnitt 4&nbsp;g) liegen in einer
             Datenbank. Sie bleiben gespeichert, bis du dein Konto in der App löschst, die Löschung verlangst (siehe
-            Abschnitt&nbsp;11) oder wir Revier einstellen. Verlässt du eine Welt, löscht der Server dort deinen Spielstand, und dein Revier wird
-            Niemandsland; dein Konto bleibt, und Meldungen anderer Spieler können deinen Namen noch nennen. Den Weg einer
-            Eroberung löscht der Server, sobald sie endet; ohne neuen Standort endet sie nach 5&nbsp;Minuten von selbst.
+            Abschnitt&nbsp;11) oder wir Revier einstellen. Verlässt du eine Welt, löscht der Server dort deinen
+            Spielstand, und dein Revier wird Niemandsland; dein Konto bleibt, und Meldungen anderer Spieler können
+            deinen Namen noch nennen. Den Weg einer Eroberung löscht der Server, sobald sie endet, und die Linie einer
+            Pipeline, sobald die Pipeline weg ist; ohne neuen Standort endet eine Tour nach 5&nbsp;Minuten von selbst.
             Chat-Nachrichten löscht er nach 30&nbsp;Tagen, Meldungen an uns 30&nbsp;Tage, nachdem wir sie bearbeitet
-            haben. Die Adresse für Benachrichtigungen löscht er, wenn du Benachrichtigungen verbietest, wenn Expo sie als
-            ungültig meldet (zum Beispiel weil die App gelöscht wurde) oder mit deinem Konto. In den Sicherungskopien von
-            Render sind gelöschte Daten noch bis zu 7&nbsp;Tage enthalten.
+            haben. Die Adresse für Benachrichtigungen löscht er, wenn du Benachrichtigungen verbietest, wenn Expo sie
+            als ungültig meldet (zum Beispiel weil die App gelöscht wurde) oder mit deinem Konto. In den
+            Sicherungskopien von Render sind gelöschte Daten noch bis zu 7&nbsp;Tage enthalten.
           </li>
           <li>
             <strong>Protokolle:</strong> Unser Server schreibt weder Standorte noch Spieldaten in Protokolle. Der

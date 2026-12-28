@@ -44,12 +44,11 @@
             </li>
             <li>
               O jogo de longa duração <strong>Território</strong> (beta) se estende por semanas. Para ele, o servidor
-              armazena de forma permanente uma conta composta por um identificador aleatório, seu nome de jogador, o local
-              da sua base e o seu território. Os outros jogadores do seu mundo veem seu nome, sua base e seu território;
-              em um mundo público, qualquer pessoa pode entrar.
-              Numa conquista ou numa incursão de sabotagem, o app envia sua localização ao servidor mesmo com o celular no
-              bolso, e então os rivais podem ver você na medida em que as regras do jogo permitem (veja a
-              seção 4&nbsp;g).
+              armazena de forma permanente uma conta composta por um identificador aleatório, seu nome de jogador, o
+              local da sua base e o seu território. Os outros jogadores do seu mundo veem seu nome, sua base, seu
+              território e sua renda; em um mundo público, qualquer pessoa pode entrar. Numa conquista ou numa incursão
+              de sabotagem, o app envia sua localização ao servidor mesmo com o celular no bolso, e então os rivais
+              podem ver você na medida em que as regras do jogo permitem (veja a seção 4&nbsp;g).
             </li>
             <li>
               O Território tem um <strong>chat</strong>; o servidor guarda as mensagens por 30&nbsp;dias. Se você permitir
@@ -85,11 +84,12 @@
           O <strong>Território</strong> (beta) é um jogo de longa duração sem rodadas: você coloca uma base no mapa, e o
           terreno ao redor dela é o seu território. Numa conquista, você caminha uma volta, e o terreno que ela cerca é
           acrescentado ao seu território. Numa incursão de sabotagem, você planta, dentro do jogo, bombas nas
-          construções de outros jogadores. Você joga em um mundo de até 100&nbsp;jogadores, no qual se entra por meio de
-          um link de convite ou com o código dele. Se o fundador o tornar público, qualquer pessoa pode entrar. Cada
-          mundo tem um chat para todos, um para cada clã e mensagens diretas. Se você quiser, seu celular avisa sobre
-          eventos importantes, como um ataque, mesmo com o app fechado. Como o Território dura semanas, o servidor
-          precisa guardar mais informações para ele do que para uma rodada (veja a seção 4&nbsp;g).
+          construções de outros jogadores ou tira recursos das torres de extração deles. Você joga em um mundo de até
+          100&nbsp;jogadores, no qual se entra por meio de um link de convite ou com o código dele. Se o fundador o
+          tornar público, qualquer pessoa pode entrar. Cada mundo tem um chat para todos, um para cada clã e mensagens
+          diretas. Se você quiser, seu celular avisa sobre eventos importantes, como um ataque, mesmo com o app fechado.
+          Como o Território dura semanas, o servidor precisa guardar mais informações para ele do que para uma rodada
+          (veja a seção 4&nbsp;g).
         </p>
       </section>
 
@@ -226,13 +226,14 @@
           </li>
           <li>
             <strong>O que é armazenado de forma permanente:</strong> seu nome de jogador, sua cor, seu mundo (e se ele é
-            público), o local da sua base, as áreas do seu território, seus recursos, construções, foguetes, drones e
-            bombas, seus equipamentos (o estoque, as barreiras laser que você instalou com o local dos dois postes e as
-            iscas), seus guardas (a área deles e o caminho que estão percorrendo), quais construções de outros jogadores
-            você ou seu clã descobriu (tipo, local, dono e quando foram vistas pela última vez), seu clã, pedidos de
-            entrada em clãs e convites de clãs, seus 30&nbsp;avisos mais recentes no app (por exemplo, quem atacou você
-            ou por onde alguém entrou no seu território) e os horários correspondentes, como o momento em que você
-            entrou, quando você mudou sua base de lugar pela última vez e quando um radar ou um disfarce termina.
+            público), o local da sua base, as áreas do seu território, seus recursos, construções, foguetes, drones,
+            bombas e sua válvula, seus equipamentos (o estoque, as barreiras laser que você instalou com o local dos
+            dois postes e as iscas), seus guardas (a área deles e o caminho que estão percorrendo), suas tubulações
+            (veja “Tubulações” mais abaixo), quais construções de outros jogadores você ou seu clã descobriu (tipo,
+            local, dono e quando foram vistas pela última vez), seu clã, pedidos de entrada em clãs e convites de clãs,
+            seus 30&nbsp;avisos mais recentes no app (por exemplo, quem atacou você ou por onde alguém entrou no seu
+            território) e os horários correspondentes, como o momento em que você entrou, quando você mudou sua base de
+            lugar pela última vez e quando um radar ou um disfarce termina.
           </li>
           <li>
             <strong>Caixas:</strong> As caixas não são de ninguém em particular: ficam no seu mundo, e todos os
@@ -257,27 +258,31 @@
             5&nbsp;minutos, a saída termina sozinha.
           </li>
           <li>
-            <strong>O que o servidor armazena de uma saída:</strong> De uma conquista, ele armazena sua última posição e a
-            volta aberta, ou seja, o trecho que você percorreu desde que saiu do seu território. Ele exclui a volta assim
-            que ela é fechada, e as duas coisas quando a conquista termina. O que continua armazenado é a área que você
-            conquistou. Se o celular ficar sem conexão no caminho, o app guarda os pontos do trajeto e os envia depois. De
-            uma incursão de sabotagem, ele não armazena nenhum trajeto: as medições mais recentes ficam apenas na memória.
-            De cada saída, ele armazena, enquanto ela dura, quando ela começou, quando chegou a última localização, por
-            quais territórios ela passou e quantas bombas você leva. Se ela terminar fora do seu terreno, ele guarda como
-            (por exemplo, quem pegou você) até você voltar para lá. Quando você entra no território de outro jogador, ele
+            <strong>O que o servidor armazena de uma saída:</strong> De uma conquista, ele armazena sua última posição e
+            a volta aberta, ou seja, o seu trajeto fora do seu território desde que você saiu dele (mesmo que ele
+            continue por outra parte separada do seu território). Ele exclui a volta assim que ela é fechada, e as duas
+            coisas quando a conquista termina. O que continua armazenado é a área que você conquistou. Se o celular
+            ficar sem conexão no caminho, o app guarda os pontos do trajeto e os envia depois. De uma incursão de
+            sabotagem, ele não armazena nenhum trajeto, a não ser que você instale uma válvula em uma torre de extração
+            (veja “Tubulações” mais abaixo): as medições mais recentes ficam apenas na memória. De cada saída, ele
+            armazena, enquanto ela dura, quando ela começou, quando chegou a última localização, por quais territórios
+            ela passou e o que você leva (bombas, válvula). Se ela terminar fora do seu terreno, ele guarda como (por
+            exemplo, quem pegou você) até você voltar para lá. Quando você entra no território de outro jogador, ele
             guarda por 10&nbsp;minutos que foi você e por onde; se uma barreira laser ou uma isca descobriu você, ele
             guarda isso por 5&nbsp;minutos. Depois disso, ele exclui as duas informações, no mais tardar na próxima vez
             que o mundo for aberto.
           </li>
           <li>
             <strong>O que os outros jogadores do seu mundo veem:</strong> seu nome de jogador, sua cor, o local da sua
-            base, seu território, seu clã e áreas em disputa. Os avisos mencionam nomes, por exemplo, quem atacou,
-            defendeu ou pegou alguém. Se você entrar no território de outro jogador numa saída, o dono e o clã do
-            território recebem um aviso sem o seu nome, e o mapa deles mostra por 10&nbsp;minutos um círculo em volta do
-            lugar por onde você entrou. O aviso guarda esse lugar, sem o seu nome, até ser substituído por avisos mais
-            novos. O próprio território também mostra por onde você andou. Por isso, é melhor não colocar sua base na
-            sua casa, principalmente em um mundo público. Você pode mudá-la de lugar depois, no máximo a cada
-            7&nbsp;dias e só dentro do seu próprio território; mas quem já viu o lugar antigo o conhece.
+            base, seu território, seu clã, áreas em disputa, quantos recursos você e seu clã ganham por dia (sem o que
+            vem de tubulações e sem descontar o que alguém tira de vocês) e, por 24&nbsp;horas, onde caiu um foguete
+            (sem nome). Os avisos mencionam nomes, por exemplo, quem atacou, defendeu ou pegou alguém. Se você entrar no
+            território de outro jogador numa saída, o dono e o clã do território recebem um aviso sem o seu nome, e o
+            mapa deles mostra por 10&nbsp;minutos um círculo em volta do lugar por onde você entrou. O aviso guarda esse
+            lugar, sem o seu nome, até ser substituído por avisos mais novos. O próprio território também mostra por
+            onde você andou. Por isso, é melhor não colocar sua base na sua casa, principalmente em um mundo público.
+            Você pode mudá-la de lugar depois, no máximo a cada 7&nbsp;dias e só dentro do seu próprio território; mas
+            quem já viu o lugar antigo o conhece.
           </li>
           <li>
             <strong>Mundos públicos:</strong> No começo, só entra em um mundo quem tem o link de convite ou o código
@@ -319,10 +324,21 @@
             mais abaixo).
           </li>
           <li>
-            <strong>O que eles não veem:</strong> Seus recursos, construções e barreiras laser só são vistos por
-            você e pelo seu clã; a construção de outro jogador é vista por quem estiver a menos de 100&nbsp;metros dela ou
-            a revelar com um drone. Depois disso, ela continua no mapa desse lado como foi vista pela última vez, mesmo que
-            você já a tenha demolido.
+            <strong>O que eles não veem:</strong> A quantidade dos seus recursos, suas construções e suas barreiras
+            laser só são vistas por você e pelo seu clã; a construção de outro jogador é vista por quem estiver a menos
+            de 100&nbsp;metros dela ou a revelar com um drone. Depois disso, ela continua no mapa desse lado como foi
+            vista pela última vez, mesmo que você já a tenha demolido.
+          </li>
+          <li>
+            <strong>Tubulações:</strong> Se numa incursão de sabotagem você instala uma válvula em uma torre de extração
+            de outro lado, seu caminho de volta vira a tubulação. Para isso, o servidor armazena a partir desse momento
+            uma linha aproximada: a torre, no máximo um ponto do seu caminho a cada 5&nbsp;minutos e o lugar onde você
+            chega ao terreno do seu lado. Se antes disso pegarem você ou a saída terminar, ele exclui a linha. Caso
+            contrário, ela fica armazenada enquanto a tubulação existir, ou seja, até o outro lado cortá-la na torre ou
+            uma das pontas dela deixar de existir (por exemplo, porque a torre não existe mais ou o terreno onde ela
+            termina não é mais do seu lado). Seu clã vê a linha inteira com o seu nome. O outro lado não recebe nenhum
+            aviso e só vê os trechos dos quais alguém desse lado chegou a até 20&nbsp;metros, nunca o seu nome. Mas, se
+            seguir a linha, ele vê mais ou menos por onde você andou e para qual território você voltou.
           </li>
           <li>
             <strong>Guardas:</strong> Os guardas andam por ruas e caminhos do OpenStreetMap. Nosso servidor baixa esses
@@ -480,16 +496,17 @@
             5&nbsp;minutos. Uma rodada dura no máximo 24&nbsp;horas, e cada reinicialização do servidor apaga tudo.
           </li>
           <li>
-            <strong>Servidor de jogo, Território:</strong> a conta e o seu progresso no jogo (veja a seção 4&nbsp;g) ficam
-            em um banco de dados. Eles permanecem armazenados até você excluir sua conta no app, pedir a exclusão (veja a
-            seção&nbsp;11) ou nós encerrarmos o Território. Se você sair de um mundo, o servidor exclui o seu progresso
-            nele, e o seu território passa a ser terra de ninguém; sua conta continua existindo, e os avisos de outros
-            jogadores ainda podem mencionar o seu nome. O servidor exclui o trajeto de uma conquista assim que ela termina;
-            sem uma nova localização, ela termina sozinha após 5&nbsp;minutos. Ele exclui as mensagens do chat após
-            30&nbsp;dias, e as denúncias feitas a nós, 30&nbsp;dias depois de tratadas. Ele exclui o endereço para
-            notificações quando você desativa as notificações, quando a Expo informa que ele é inválido (por exemplo,
-            porque o app foi desinstalado) ou junto com a sua conta. As cópias de segurança da Render ainda contêm dados
-            excluídos por até 7&nbsp;dias.
+            <strong>Servidor de jogo, Território:</strong> a conta e o seu progresso no jogo (veja a seção 4&nbsp;g)
+            ficam em um banco de dados. Eles permanecem armazenados até você excluir sua conta no app, pedir a exclusão
+            (veja a seção&nbsp;11) ou nós encerrarmos o Território. Se você sair de um mundo, o servidor exclui o seu
+            progresso nele, e o seu território passa a ser terra de ninguém; sua conta continua existindo, e os avisos
+            de outros jogadores ainda podem mencionar o seu nome. O servidor exclui o trajeto de uma conquista assim que
+            ela termina, e a linha de uma tubulação assim que a tubulação deixa de existir; sem uma nova localização,
+            uma saída termina sozinha após 5&nbsp;minutos. Ele exclui as mensagens do chat após 30&nbsp;dias, e as
+            denúncias feitas a nós, 30&nbsp;dias depois de tratadas. Ele exclui o endereço para notificações quando você
+            desativa as notificações, quando a Expo informa que ele é inválido (por exemplo, porque o app foi
+            desinstalado) ou junto com a sua conta. As cópias de segurança da Render ainda contêm dados excluídos por
+            até 7&nbsp;dias.
           </li>
           <li>
             <strong>Registros (logs):</strong> nosso servidor não grava localizações nem dados do jogo em registros. O
